@@ -1,0 +1,2399 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="KurulAI" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#0d9488" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" sizes="192x192" href="data:image/png;base64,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" />
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%20%22KurulAI%20%E2%80%94%20T%C4%B1p%202%20Kurul%20Asistan%C4%B1%22%2C%20%22short_name%22%3A%20%22KurulAI%22%2C%20%22description%22%3A%20%22T%C4%B1p%202.%20s%C4%B1n%C4%B1f%20kurul%20haz%C4%B1rl%C4%B1k%20asistan%C4%B1%3A%20slayt%20%C3%B6zeti%2C%20%C3%A7%C4%B1km%C4%B1%C5%9F%20analizi%2C%20test%2C%20fla%C5%9F%20kart%20ve%20%C5%9Femalar.%22%2C%20%22start_url%22%3A%20%22.%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%23f8fafc%22%2C%20%22theme_color%22%3A%20%22%230d9488%22%2C%20%22orientation%22%3A%20%22any%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAJ30lEQVR42u2dW3MURRiGp4eBEBP%2Bz16oHMQLrxUEFUVFxZKEHLA0uZYEyMGwYHnhlYoIEhQ8V4nKwYv9PwQSCqjxYhLYw2x2Z6bP/TxVXaVstre75/36e7vnJHacPxVZQhpBSAgbGpGkKYIHK46/kYBIED1YGBDCpwBA9GBtMCQK60f4IFNHQlEAIHwINxBixA%2BOL56tsEAIH5zMBjHih5CzQYz4IeQgKGuBED54YYlixA8hZ4Ok4Fe0iv/uyIkax9R9dpybb2gOgr4zgRiuz1sj/rsjkwg%2BiIBY0BEQwokAQPQEgwsBkJoQvqaZAizI7IqOtegjABa0iv/uyESt%2ByAsIvggAkKrBkSVANAifoRPIJgKAjGkIQBWcjo6jOhBn0a6BkCcfZZb0k0%2B67vkd%2Bzzhoy6Kf6UTBN5QSGl/q5aFkP1RYUz/3itU/gAxnQjcjKAc50Az2nXSruWZBKrsD6d4l/C8lAKWqKlnCCQb4Vi%2BTP/WI74AcpkgvYgGKvJzwDpuuPPStr2/4VKh/jrS40q9VEow/WcIKhWZ4vGY1kpa2W0XfxnsT0UOXaofrY1CEbHZO0OqVkEtzcYwFZNxTK2PldGj9cQP%2BgMgmbNlSDdbBeooPVpbwgpm6KytE%2B8Flmg4Xqd2R8UZwG5Gour2J%2BV0dEa4geTQdCswTI2SOKjEQVHBgxRXnulLdDK6Ah3coEVVNGilDXAcP0c9gc02yA5mkuy6yOwPxCkDUrjMmeTV0aPPUk5Q/XzDc7YU0yUofr5psXwsVqZOpLKV/7zmCywhRJalLALhP0Bd21QzKBByBQOgHvHP3rq/89%2Bwe4PGKVZg83a1GSBsD/gtg3CAgEWCCBUsECOc%2B/4h22e%2BEssEBkgTPF3%2BzcgAIIQP0FQKgDK35HD3UlmSj8Cz/4mvLvErLgpHmzJEkcZhJ6L4CrX8nAdkP2k9BcL5HXK75EFxo5igbBAHtmasQ8YBHaBAGStATgRFgCCvnbLAEXvoGlfb1D0lnK26f1gxqTod7FAgAUitbrB/bH3OFayLRCygsAzAJSZfZ9Z%2Bsq59rvWZh1wIqyPkmc9sn%2Bz9wRYd3vAiTBOhBWaOY%2BU%2BgxcyQDsg3Yt/Qj8/tgRa9rSE/ZBOwoWSILluD9%2BxAH7o6udWCA/rM/4uwxCGItgIGCC3gblRJg8BG10rH9kgNzZ/B1v22Nb37BAAGYDgF0gWTsu2exq5w6Q38etfN/IAB0ifptBwAIBQR4GSVohxabsAikfk9Xxw06009XxJwNIFpsqwYKiDMBzgZRMQ7TRkX6xC7ReVidkztw27wCtZ6qJwxG7QOwCQeAQAEpm17eM1DO4%2BDWDX3gNwLVA0erEmwpqNTE2IsjjV6VPZABPGFz8xpLAxwIBuBQAYe8CqZoFs3p17gBl3xlc/LbU99gFAsvWJYcYBCwQEGhYIIX255AGcam3P4OLF6JqJ8%2BwQNC30GinXxkg5OcCFSWNosGFC4W/o7xtFb%2B/OvFGsM8FCvZE2Ork65r6KzS0TdZjE32AE2FqbMXCdxoDzVx7QyPhamj1fVU5TtslCT0N9DgFuQu0Vtr%2BZGX7wkXFuyyy6u6fbEzYBYLcWfYig%2BDtLhAoZ23yNSV/S%2BBKWAOEtgu0NnnQUD9VjZWwtC52gTyxP98X%2Bncb2qZ3csACeT77g%2BcBENIuUNEZ9pLEXZaDmneANnasLkmvk10gUJShDjAI2jNAINcClRJXjzq3z1%2BSWp/s9pWpd23yQGjXAmme5U64McsVFndg7VN5HHX2TesawBXxF%2BtbUdHo8/9P1gHzl6XWrfo49h4nB9cAaydexXD6sE7RdBx1/U6M%2BPNS8GUlf%2BvKGHVri%2B426vg9TRbINdRtr2YHVcYYqX7GqC3HkW1Q6Mg6P2j5Tmvg7vdyLAkAC8Rlv%2B/f723fsECVrYWsHRy72piJXlggfrUWSMsdYQPzV6IHJ/ZZK/mB%2BSuaZ9R9Lb9ZdGx03b2VOnhcStwR5qfIXG%2BXDX01OWnpOi5aT4QNzC9bJojlSNYFWcX7Vs6aVG%2BzC4G6rE2T2t8RNjC3HEEFf2Hx3etWHNvi7wgDEzz4%2BBW/7JWjExsvyTP6QjtRIhAqWrW5qwrEfzXifgBQIi76rDwDAGILF16SZ3Qd8LLT4z0w96OFGuCpENCXcM3XgQVCXPQRCwTujbfwZozIAM7Muj/RDiwQmBSyb%2BJfDwBOhMkuA3PXFKV2cyfusj75%2BGCskN8RZtP7x3qhoI0DZ64Z/X0bnguEBQrdCm0SBBufFQoU1yxQGomoSGkNNkHpUraduS7tIG07c117Wzd%2BU/VvyyhVNJkwB8KG4EMECwRBw4kwJ2CcVY0VGUCprfiZQcACAUGEBQLGGAsEgAUKzsL8wiBggYAxtnO8tD8XCApkj9O/MgiKNYkFgtDXAFwOrbpsO/1bhXRO4blAAOwCAbALFNAC%2BHfGV4MmyQBaBQ3WZQB2Qe2EsdUzblggjWw9/Uf08JOXev4NY4sF8joIynwGaiAALAkCxG9oDYAFMhUEfzKWFlggrgWCoFfBWCDAAmGBIFQLRAaAoCEAAAuEBQIsEAAWCAALhAUCLFA3tp76q7Hx3w8/fbHGgINJmjXYrE0sEIB6C4QNAnftTxYAVa/n4XogsIUSWozLvJMsmb3xdB0wtbfGO/EoJsrDqb1P/H8ye6NRSstRJET1eRwbBO7ZnyiKhJRF8KOpF9gNAq3I0lzpAEhm/25wGMCKnZwKWkzk2RdsEDhlf1oygCgXef80nqakPdgg0GR/9tTyNFgmamJVDQNQLX5Ja4BqT%2BZNZv9tdAYWhaL%2BSdCZ9qrVF8swUs1B8GhqN1kAFM3%2Bu2t5mquyaIhVNxTAZk3FslJTMnuz0dlgUjalemkXf6Y1OXXHbeeGRZVz08lMexDsqnHOnlKlPJra1Sr%2BmZuNinW2aFy6BeoIguld2CEoZ3umc8SvwQKJynZo5lZOEJDKKQVsT4f4b8mwPULbO8I6g2AnmQD6nPl31jbTkkzElpM3u32WquiM6g6BP8KXrBVRdBdISNkdmrndyO8oaZ7SbHnyxH9b1m5PVy2L%2BOStzaJG6v1ej6efz7VBW3KCBPxHox66nuTtFQDagoBAQPi6xb8eALf7qSSVPwjP9VwUb5m5Q0B4IXhjx7rn5T39BoCSIOh3cMBfFE5yfV3bZjwACAZEbzgA7hSpVOtDUB5PP0tAeCH4/3Rb2b6vbBbxZ3eKVs6TgMBmCl3WH6v%2BAQBbxR9F5W%2BKF2QDcFn4VTIA2QC8EL%2BMACAIwFnxV7FAWCJwWvgyMwDZAJwU/3oGUNZAsgFYP7kmCidtAgGsdxWJ5g4QDGCVlU4MdoxgAOPrx8TgurX9hwkIBK%2Bd/wE3tTK5dC%2BsOwAAAABJRU5ErkJggg%3D%3D%22%2C%20%22sizes%22%3A%20%22192x192%22%2C%20%22type%22%3A%20%22image/png%22%2C%20%22purpose%22%3A%20%22any%20maskable%22%7D%5D%7D" />
+  <title>KurulAI — Tıp 2. Sınıf Akıllı Kurul Hazırlık Asistanı</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              200: '#99f6e4',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#134e4a',
+            },
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html, body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background-color: #f8fafc; color: #0f172a; padding-bottom: env(safe-area-inset-bottom); }
+    header { padding-top: env(safe-area-inset-top); }
+    .card-shadow { box-shadow: 0 1px 3px rgba(15,23,42,.06), 0 4px 16px rgba(15,23,42,.04); }
+    .perspective-1000 { perspective: 1000px; }
+    .flip-inner { transition: transform 0.55s cubic-bezier(.4,.2,.2,1); transform-style: preserve-3d; position: relative; }
+    .flip-inner.is-flipped { transform: rotateY(180deg); }
+    .flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    .flip-back { transform: rotateY(180deg); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .diagram-node { transition: all .18s ease; cursor: pointer; }
+    .diagram-node:hover { transform: translateY(-2px); filter: drop-shadow(0 6px 12px rgba(13,148,136,.18)); }
+    .diagram-node.active-node { ring: 2px solid #0d9488; box-shadow: 0 0 0 3px rgba(13,148,136,.28); }
+    .fade-in { animation: fadeIn .25s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .toast-enter { animation: toastIn .25s ease-out; }
+    @keyframes toastIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+  <!-- Global Drop Overlay (Drop anywhere on screen) -->
+  <div id="globalDropOverlay" class="hidden fixed inset-0 z-[100] bg-brand-900/75 backdrop-blur-sm flex items-center justify-center p-6 pointer-events-none">
+    <div class="max-w-md w-full rounded-3xl border-4 border-dashed border-white/90 bg-white/10 text-white p-10 text-center space-y-3 shadow-2xl">
+      <div class="w-16 h-16 rounded-2xl bg-white/20 mx-auto flex items-center justify-center">
+        <i data-lucide="file-down" class="w-8 h-8"></i>
+      </div>
+      <h2 class="text-2xl font-extrabold tracking-tight">Buraya Bırak!</h2>
+      <p class="text-sm text-brand-50">PDF, metin dosyası veya seçili notunu bırak — otomatik özet, flaş kart ve test sorusu anında oluşsun.</p>
+    </div>
+  </div>
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-sky-600 flex items-center justify-center text-white shadow-sm">
+          <i data-lucide="activity" class="w-5 h-5"></i>
+        </div>
+        <div class="leading-tight">
+          <div class="flex items-center gap-1.5">
+            <span class="font-extrabold text-base sm:text-lg tracking-tight text-slate-900">Kurul<span class="text-brand-600">AI</span></span>
+            <span class="hidden sm:inline-flex text-[10px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded bg-brand-50 text-brand-700 border border-brand-200">Tıp 2</span>
+          </div>
+          <p class="hidden sm:block text-[11px] text-slate-500">Yüksek Verimli Kurul Çalışma Asistanı</p>
+        </div>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav id="desktopNav" class="hidden lg:flex items-center gap-1 bg-slate-100 p-1 rounded-xl" aria-label="Ana menü">
+        <button data-tab="dashboard" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="layout-dashboard" class="w-4 h-4"></i>Genel Bakış</button>
+        <button data-tab="slides" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="file-text" class="w-4 h-4"></i>Slayt Özeti</button>
+        <button data-tab="exams" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="scan-search" class="w-4 h-4"></i>Çıkmış Analizi</button>
+        <button data-tab="quiz" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="check-circle-2" class="w-4 h-4"></i>Test Çöz</button>
+        <button data-tab="flashcards" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="layers" class="w-4 h-4"></i>Flaş Kartlar</button>
+        <button data-tab="diagrams" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="git-fork" class="w-4 h-4"></i>Şemalar</button>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="openQuickAddBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold transition shadow-sm whitespace-nowrap">
+          <i data-lucide="plus" class="w-4 h-4"></i><span>Materyal Ekle</span>
+        </button>
+        <button id="openInstallBtn" title="Ana Ekrana Ekle" class="inline-flex items-center gap-1 px-2.5 py-2 rounded-lg text-brand-700 bg-brand-50 hover:bg-brand-100 border border-brand-200 text-xs font-semibold transition whitespace-nowrap">
+          <i data-lucide="smartphone" class="w-4 h-4"></i><span class="hidden sm:inline">Ana Ekrana Ekle</span>
+        </button>
+        <button id="openSettingsBtn" title="Veri Yönetimi & Yedekleme" class="p-2 rounded-lg text-slate-600 hover:bg-slate-100 border border-slate-200 transition">
+          <i data-lucide="database" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Horizontal Tab Bar -->
+    <div class="lg:hidden border-t border-slate-100 bg-white overflow-x-auto no-scrollbar">
+      <div class="flex items-center gap-1 px-3 py-2 min-w-max">
+        <button data-tab="dashboard" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="layout-dashboard" class="w-3.5 h-3.5"></i>Özet</button>
+        <button data-tab="slides" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="file-text" class="w-3.5 h-3.5"></i>Slaytlar</button>
+        <button data-tab="exams" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="scan-search" class="w-3.5 h-3.5"></i>Çıkmışlar</button>
+        <button data-tab="quiz" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>Test</button>
+        <button data-tab="flashcards" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="layers" class="w-3.5 h-3.5"></i>Kartlar</button>
+        <button data-tab="diagrams" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap"><i data-lucide="git-fork" class="w-3.5 h-3.5"></i>Şemalar</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-6">
+    <!-- TAB 1: DASHBOARD -->
+    <section id="tab-dashboard" class="tab-panel fade-in space-y-5">
+      <!-- Hero Banner -->
+      <div class="rounded-2xl bg-gradient-to-r from-brand-800 via-brand-700 to-sky-700 text-white p-5 sm:p-7 card-shadow relative overflow-hidden">
+        <div class="absolute right-0 top-0 -mr-10 -mt-10 w-56 h-56 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+        <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5 max-w-2xl">
+            <button id="editCommitteeBtn" title="Kurul adını düzenle" class="inline-flex items-center gap-1.5 text-xs font-medium bg-white/15 hover:bg-white/25 backdrop-blur px-2.5 py-1 rounded-full transition">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-300"></i>
+              <span id="activeCommitteeLabel">Kurulunu Adlandır</span>
+              <i data-lucide="pencil" class="w-3 h-3 opacity-80"></i>
+            </button>
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">Detaylara boğulma, sınavda çıkan özü yakala.</h1>
+            <p class="text-sm text-brand-50/90">Slayt notlarını yapıştır, çıkmış soruları ekle; KurulAI tarayıcında yüksek verimli özet, soru dili analizi, flaş kart ve 5 şıklı kurul testleri üretsin.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 shrink-0">
+            <button onclick="switchTab('slides')" class="px-4 py-2 rounded-xl bg-white text-brand-800 hover:bg-brand-50 font-semibold text-sm transition flex items-center gap-1.5 shadow-sm">
+              <i data-lucide="upload" class="w-4 h-4"></i> Slayt Özetle
+            </button>
+            <button onclick="switchTab('quiz')" class="px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/25 font-semibold text-sm transition flex items-center gap-1.5">
+              <i data-lucide="play" class="w-4 h-4"></i> Hızlı Test
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4" id="kpiGrid"></div>
+
+      <!-- Charts + Action Row -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="lg:col-span-2 bg-white rounded-2xl p-5 border border-slate-200/80 card-shadow">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">Derslere Göre Çıkmış Soru &amp; Materyal Dağılımı</h2>
+              <p class="text-xs text-slate-500">Hangi dersten daha çok soru ve slayt olduğuna göre çalışmanı önceliklendir</p>
+            </div>
+            <span class="text-xs font-medium px-2 py-1 rounded-lg bg-slate-100 text-slate-600">Canlı</span>
+          </div>
+          <div class="relative h-64">
+            <canvas id="courseWeightChart"></canvas>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 card-shadow flex flex-col justify-between gap-4">
+          <div>
+            <h2 class="text-base font-bold text-slate-900 mb-1">Bugünün Yüksek Verim Planı</h2>
+            <p class="text-xs text-slate-500 mb-3">Sadece bilmen gereken adımlar</p>
+            <div id="todayActionList" class="space-y-2.5"></div>
+          </div>
+          <div class="pt-3 border-t border-slate-100">
+            <div class="flex items-center justify-between text-xs mb-1.5">
+              <span class="font-medium text-slate-600">Kurul Hazırlık Skoru</span>
+              <span id="readinessText" class="font-bold text-brand-700">%0</span>
+            </div>
+            <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+              <div id="readinessBar" class="h-full bg-gradient-to-r from-brand-500 to-sky-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-1.5">Test doğruluğu ve kart hâkimiyetine göre hesaplanır.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent High-Yield Pearls -->
+      <div class="bg-white rounded-2xl p-5 border border-slate-200/80 card-shadow">
+        <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center gap-2">
+            <i data-lucide="zap" class="w-4 h-4 text-amber-500"></i>
+            <h2 class="text-base font-bold text-slate-900">Kurulda En Çok Puan Getiren Altın Bilgiler</h2>
+          </div>
+          <button onclick="switchTab('slides')" class="text-xs font-semibold text-brand-600 hover:text-brand-700">Tüm slaytları gör →</button>
+        </div>
+        <div id="goldenPearlsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: SLIDES & SUMMARIZER -->
+    <section id="tab-slides" class="tab-panel hidden fade-in space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-xl font-extrabold text-slate-900">Slayt Özeti &amp; Akıllı Analiz</h1>
+          <p class="text-sm text-slate-500">Noteful'dan dışa aktardığın <code>.pdf</code> dosyasını doğrudan yükle veya metni yapıştır; kritik cümleleri, hafıza ipuçlarını ve test sorularını otomatik çıkar.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <select id="slideCourseFilter" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500">
+            <option value="Tümü">Tüm Dersler</option>
+            <option value="Anatomi">Anatomi</option>
+            <option value="Fizyoloji">Fizyoloji</option>
+            <option value="Biyokimya">Biyokimya</option>
+            <option value="Histoloji">Histoloji</option>
+            <option value="Mikrobiyoloji">Mikrobiyoloji</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Add New Slide Panel -->
+      <div class="bg-white rounded-2xl border border-slate-200 card-shadow overflow-hidden">
+        <button id="toggleSlideFormBtn" class="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-50 transition">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center"><i data-lucide="file-plus-2" class="w-4 h-4"></i></div>
+            <div>
+              <h2 class="text-sm sm:text-base font-bold text-slate-900">Yeni Slayt / Ders Notu Ekle ve Özetle</h2>
+              <p class="text-xs text-slate-500">Her yeni slaytı ekle; otomatik özet, flaş kart ve 5 şıklı örnek soru üret</p>
+            </div>
+          </div>
+          <i id="slideFormChevron" data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform"></i>
+        </button>
+
+        <div id="slideFormWrap" class="border-t border-slate-100 p-5 bg-slate-50/50 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Slayt / Konu Başlığı</label>
+              <input id="newSlideTitle" type="text" placeholder="Örn: Kalbin İleti Sistemi ve EKG Temelleri" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Ders</label>
+              <input id="newSlideCourse" list="courseSuggestions" type="text" value="Anatomi" placeholder="Örn: Patoloji" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+            </div>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+              <label class="text-xs font-semibold text-slate-600">Slayt İçeriğini Yapıştır (Ctrl+V)</label>
+              <div class="flex items-center gap-2">
+                <label class="cursor-pointer inline-flex items-center gap-1 text-xs font-semibold text-white bg-brand-600 hover:bg-brand-700 px-3 py-1.5 rounded-lg transition shadow-sm">
+                  <i data-lucide="file-up" class="w-3.5 h-3.5"></i> PDF / TXT Yükle
+                  <input id="slideFileInput" type="file" accept=".pdf,.txt,.md,.text,.csv,application/pdf" class="hidden" />
+                </label>
+                <span class="text-[11px] text-slate-400">PDF/PPTX aç → Ctrl+A → Ctrl+C</span>
+              </div>
+            </div>
+            <div id="pdfDropZone" class="mb-2.5 rounded-xl border-2 border-dashed border-brand-300 bg-brand-50/40 hover:bg-brand-50 transition p-3.5 text-center cursor-pointer">
+              <div class="flex flex-col sm:flex-row items-center justify-center gap-2 text-xs text-brand-800">
+                <i data-lucide="file-text" class="w-4 h-4 text-brand-600 shrink-0"></i>
+                <span><b>Sayfanın herhangi bir yerine</b> PDF, .txt veya seçili metni sürükleyip bırak — anında özet, kart ve soru oluşur</span>
+              </div>
+              <div id="pdfReadStatus" class="hidden mt-2 text-[11px] font-semibold text-brand-700"></div>
+            </div>
+            <textarea id="newSlideText" rows="6" placeholder="PDF veya PowerPoint slaytındaki yazıları buraya yapıştır... Örn: 'SA düğüm sağ atriyum üst duvarında bulunur ve en hızlı depolarizasyon hızına sahiptir. AV düğüm iletimi 0.1 saniye geciktirir...'" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 leading-relaxed"></textarea>
+            <p class="text-[11px] text-slate-400 mt-1">İpucu: PDF/PPTX slaytlarını açıp Ctrl+A → Ctrl+C yaparak buraya yapıştırabilirsin. Tarayıcı içi akıllı analiz motoru otomatik olarak yüksek verimli maddeleri, flaş kartları ve soru taslaklarını üretir.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-4 text-xs text-slate-600">
+              <label class="inline-flex items-center gap-1.5 cursor-pointer"><input id="autoMakeCards" type="checkbox" checked class="accent-brand-600 rounded" /> Otomatik Flaş Kart üret</label>
+              <label class="inline-flex items-center gap-1.5 cursor-pointer"><input id="autoMakeQuiz" type="checkbox" checked class="accent-brand-600 rounded" /> Otomatik Test Sorusu üret</label>
+            </div>
+            <button id="analyzeSlideBtn" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition shadow-sm">
+              <i data-lucide="sparkles" class="w-4 h-4"></i> Özetle ve Kurula Ekle
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slides List -->
+      <div id="slidesList" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- TAB 3: PAST EXAMS (ÇIKMIŞ ANALİZİ) -->
+    <section id="tab-exams" class="tab-panel hidden fade-in space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-xl font-extrabold text-slate-900">Çıkmış Soru &amp; Hoca Dili Analizi</h1>
+          <p class="text-sm text-slate-500">Hocaların soru sorma kalıplarını, sık kurulan tuzakları ve en çok yoklanan kavramları keşfet.</p>
+        </div>
+        <button id="toggleExamFormBtn" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold transition shadow-sm shrink-0">
+          <i data-lucide="plus-circle" class="w-4 h-4"></i> Çıkmış Soru Ekle
+        </button>
+      </div>
+
+      <!-- Add Past Exam Form -->
+      <div id="examFormWrap" class="hidden bg-white rounded-2xl border border-sky-200 p-5 card-shadow space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-base font-bold text-slate-900">Yeni Çıkmış Soru Ekle &amp; İrdele</h2>
+          <button id="closeExamFormBtn" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Ders</label>
+            <input id="newExamCourse" list="courseSuggestions" type="text" value="Anatomi" placeholder="Ders adı" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Yıl / Sınav</label>
+            <input id="newExamYear" type="text" placeholder="Örn: 2025 Final / Kurul 2" value="2026 Kurul" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Doğru Şık</label>
+            <select id="newExamAnswer" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm">
+              <option value="0">A</option>
+              <option value="1">B</option>
+              <option value="2">C</option>
+              <option value="3">D</option>
+              <option value="4">E</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Soru Kökü</label>
+          <textarea id="newExamStem" rows="3" placeholder="Örn: Aşağıdakilerden hangisi sol koroner arterin dalı değildir?" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-sky-500 focus:outline-none"></textarea>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2">
+          <input id="newOpt0" type="text" placeholder="A şıkkı" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs" />
+          <input id="newOpt1" type="text" placeholder="B şıkkı" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs" />
+          <input id="newOpt2" type="text" placeholder="C şıkkı" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs" />
+          <input id="newOpt3" type="text" placeholder="D şıkkı" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs" />
+          <input id="newOpt4" type="text" placeholder="E şıkkı" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Kısa Açıklama / Tuzak Notu (Opsiyonel)</label>
+          <input id="newExamExp" type="text" placeholder="Doğru cevabın nedenini ve hocanın çeldiricisini yaz..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <button type="button" id="parseBulkExamOpenBtn" class="text-xs font-semibold text-sky-700 hover:underline">Toplu çıkmış metni yapıştırmak ister misin?</button>
+          <button id="saveNewExamBtn" class="inline-flex items-center gap-1.5 px-5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold transition">
+            <i data-lucide="scan" class="w-4 h-4"></i> Analiz Et &amp; Kaydet
+          </button>
+        </div>
+
+        <!-- Bulk Paste Box -->
+        <div id="bulkExamBox" class="hidden pt-3 border-t border-slate-100 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label class="block text-xs font-semibold text-slate-600">Toplu Soru Yapıştır veya Çıkmış PDF Yükle (Her soru bloğunu boş satırla ayır)</label>
+            <label class="cursor-pointer inline-flex items-center gap-1 text-xs font-semibold text-sky-700 bg-sky-50 hover:bg-sky-100 px-2.5 py-1 rounded-lg border border-sky-200 transition">
+              <i data-lucide="file-up" class="w-3.5 h-3.5"></i> Çıkmış PDF Yükle
+              <input id="examPdfInput" type="file" accept=".pdf,.txt,application/pdf" class="hidden" />
+            </label>
+          </div>
+          <div id="examPdfStatus" class="hidden text-[11px] font-semibold text-sky-700"></div>
+          <textarea id="bulkExamText" rows="5" placeholder="Aşağıdakilerden hangisi sağ atriyuma açılır?&#10;A) Pulmoner ven&#10;B) Koroner sinüs&#10;C) Sol ana bronş&#10;D) Duktus torasikus&#10;E) İnferior pulmoner ven&#10;Cevap: B" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs font-mono"></textarea>
+          <button id="importBulkExamBtn" class="px-4 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800">Toplu İçe Aktar ve Analiz Et</button>
+        </div>
+      </div>
+
+      <!-- Analytics Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 card-shadow">
+          <h3 class="text-sm font-bold text-slate-900 mb-1">Hocaların Soru Sorma Dili</h3>
+          <p class="text-xs text-slate-500 mb-3">Eklediğin çıkmışların soru kökü kalıpları</p>
+          <div class="relative h-56">
+            <canvas id="questionStyleChart"></canvas>
+          </div>
+        </div>
+        <div class="lg:col-span-2 bg-white rounded-2xl p-5 border border-slate-200/80 card-shadow space-y-3">
+          <div class="flex items-center gap-2">
+            <i data-lucide="radar" class="w-4 h-4 text-sky-600"></i>
+            <h3 class="text-sm font-bold text-slate-900">Tespit Edilen Soru Kalıpları &amp; Sınav Taktikleri</h3>
+          </div>
+          <div id="styleInsightsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200/80">
+            <div class="flex items-center gap-1.5 text-xs font-bold text-amber-800 mb-1">
+              <i data-lucide="alert-triangle" class="w-4 h-4"></i> En Sık Kullanılan Çeldirici / Tuzak Kelimeler
+            </div>
+            <div id="trapKeywordsWrap" class="flex flex-wrap gap-1.5 mt-1.5"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Exam Question Bank Filter -->
+      <div class="bg-white rounded-2xl p-5 border border-slate-200/80 card-shadow space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base font-bold text-slate-900">İrdelenen Çıkmış Sorular</h3>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="examSearchInput" type="text" placeholder="Soru veya kavram ara..." class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs w-44 sm:w-56" />
+            <select id="examStyleFilter" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs bg-white">
+              <option value="Tümü">Tüm Kalıplar</option>
+              <option value="Olumsuz Kök (Yanlıştır/Değildir)">Olumsuz Kök</option>
+              <option value="Klinik Vaka / Hasta Sorusu">Klinik Vaka</option>
+              <option value="En Sık / Altın Standart">En Sık / Altın Standart</option>
+              <option value="Mekanizma / Neden-Sonuç">Mekanizma</option>
+              <option value="Doğrudan Bilgi">Doğrudan Bilgi</option>
+            </select>
+          </div>
+        </div>
+        <div id="examBankList" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: QUIZ SIMULATOR -->
+    <section id="tab-quiz" class="tab-panel hidden fade-in space-y-5">
+      <div id="quizSetupView" class="max-w-3xl mx-auto bg-white rounded-2xl p-6 border border-slate-200 card-shadow space-y-5">
+        <div class="text-center space-y-1">
+          <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 mx-auto flex items-center justify-center mb-2">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h1 class="text-xl font-extrabold text-slate-900">Kurul Test Simülatörü</h1>
+          <p class="text-sm text-slate-500">Çıkmış sorular ve slaytlarından otomatik üretilen 5 şıklı (A–E) sorularla kendini dene.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1.5">Ders Seçimi</label>
+            <select id="quizCourseSelect" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-sm font-medium">
+              <option value="Tümü">Tüm Dersler (Karma Kurul)</option>
+              <option value="Anatomi">Anatomi</option>
+              <option value="Fizyoloji">Fizyoloji</option>
+              <option value="Biyokimya">Biyokimya</option>
+              <option value="Histoloji">Histoloji</option>
+              <option value="Mikrobiyoloji">Mikrobiyoloji</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1.5">Soru Sayısı</label>
+            <select id="quizCountSelect" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-sm font-medium">
+              <option value="5">5 Soru (Hızlı Tekrar)</option>
+              <option value="10" selected>10 Soru (Mini Kurul)</option>
+              <option value="999">Tüm Sorular</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1.5">Çalışma Modu</label>
+            <select id="quizModeSelect" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-sm font-medium">
+              <option value="learn">Öğrenme Modu (Anında Açıklama)</option>
+              <option value="exam">Sınav Modu (Sonda Sonuç)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="startQuizBtn" class="px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm transition shadow-sm flex items-center gap-2">
+            <i data-lucide="play" class="w-4 h-4"></i> Testi Başlat
+          </button>
+          <button id="startWrongQuizBtn" class="hidden px-5 py-3 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 font-semibold text-sm transition flex items-center gap-2">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i> Yanlışlarımı Tekrar Çöz (<span id="wrongCountBadge">0</span>)
+          </button>
+        </div>
+      </div>
+
+      <!-- Active Quiz View -->
+      <div id="quizActiveView" class="hidden max-w-3xl mx-auto space-y-4">
+        <div class="bg-white rounded-2xl px-4 py-3 border border-slate-200 card-shadow flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <span id="quizProgressLabel" class="text-sm font-bold text-slate-900">Soru 1 / 10</span>
+            <span id="quizCourseBadge" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-brand-50 text-brand-700"></span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="flex items-center gap-1 text-xs font-mono font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-lg">
+              <i data-lucide="clock" class="w-3.5 h-3.5"></i><span id="quizTimer">00:00</span>
+            </div>
+            <button id="quitQuizBtn" class="text-xs font-semibold text-slate-500 hover:text-rose-600">Bitir</button>
+          </div>
+        </div>
+
+        <div class="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden">
+          <div id="quizProgressBar" class="h-full bg-brand-600 transition-all duration-300" style="width: 10%"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 sm:p-7 border border-slate-200 card-shadow space-y-5">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="quizStyleTag" class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200"></span>
+              <span id="quizSourceTag" class="text-[11px] text-slate-400"></span>
+            </div>
+            <p id="quizStem" class="text-base sm:text-lg font-semibold text-slate-900 leading-relaxed"></p>
+          </div>
+
+          <div id="quizOptionsWrap" class="space-y-2.5"></div>
+
+          <div id="quizExplanationBox" class="hidden rounded-xl p-4 bg-slate-50 border border-slate-200 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span id="quizFeedbackTitle" class="text-xs font-bold uppercase tracking-wide"></span>
+              <button id="quizToCardBtn" class="text-xs font-semibold text-brand-700 hover:underline flex items-center gap-1">
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i> Flaş Karta Dönüştür
+              </button>
+            </div>
+            <p id="quizExplanationText" class="text-sm text-slate-700 leading-relaxed"></p>
+          </div>
+
+          <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+            <button id="quizPrevBtn" class="px-4 py-2 rounded-xl border border-slate-200 text-sm font-semibold text-slate-600 hover:bg-slate-50 disabled:opacity-40">← Önceki</button>
+            <button id="quizNextBtn" class="px-5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition">Sonraki →</button>
+          </div>
+        </div>
+
+        <div id="quizNavDots" class="flex flex-wrap justify-center gap-1.5"></div>
+      </div>
+
+      <!-- Quiz Results View -->
+      <div id="quizResultView" class="hidden max-w-3xl mx-auto bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 card-shadow text-center space-y-5">
+        <div id="quizResultIcon" class="w-16 h-16 rounded-full mx-auto flex items-center justify-center bg-brand-100 text-brand-700">
+          <i data-lucide="trophy" class="w-8 h-8"></i>
+        </div>
+        <div>
+          <h2 class="text-2xl font-extrabold text-slate-900" id="quizResultTitle">Tebrikler!</h2>
+          <p class="text-sm text-slate-500 mt-1" id="quizResultSubtitle"></p>
+        </div>
+        <div class="grid grid-cols-3 gap-3 max-w-md mx-auto">
+          <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-3">
+            <div class="text-2xl font-extrabold text-emerald-700" id="resCorrect">0</div>
+            <div class="text-xs font-medium text-emerald-600">Doğru</div>
+          </div>
+          <div class="rounded-xl bg-rose-50 border border-rose-200 p-3">
+            <div class="text-2xl font-extrabold text-rose-700" id="resWrong">0</div>
+            <div class="text-xs font-medium text-rose-600">Yanlış</div>
+          </div>
+          <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+            <div class="text-2xl font-extrabold text-slate-800" id="resScore">%0</div>
+            <div class="text-xs font-medium text-slate-500">Başarı</div>
+          </div>
+        </div>
+        <div id="quizReviewList" class="text-left space-y-2.5 max-h-80 overflow-y-auto pr-1"></div>
+        <div class="flex flex-wrap justify-center gap-3 pt-2">
+          <button onclick="showQuizSetup()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm">Yeni Test</button>
+          <button id="retryWrongBtn" class="hidden px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-semibold text-sm">Yanlışları Tekrar Çöz</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: FLASHCARDS -->
+    <section id="tab-flashcards" class="tab-panel hidden fade-in space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-xl font-extrabold text-slate-900">Aktif Tekrar Flaş Kartları</h1>
+          <p class="text-sm text-slate-500">Kısa, öz ve akılda kalıcı soru-cevap kartlarıyla pekiştir. Klavyeden <code>Boşluk</code> ile çevir, <code>1-4</code> ile puanla.</p>
+        </div>
+        <button id="toggleNewCardBtn" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition shadow-sm shrink-0">
+          <i data-lucide="plus" class="w-4 h-4"></i> Kart Ekle
+        </button>
+      </div>
+
+      <!-- Add Card Form -->
+      <div id="newCardFormWrap" class="hidden bg-white rounded-2xl border border-brand-200 p-5 card-shadow space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <input id="newCardCourse" list="courseSuggestions" type="text" value="Anatomi" placeholder="Ders adı" class="px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+          <input id="newCardFront" type="text" placeholder="Ön Yüz (Soru / Kavram)" class="sm:col-span-2 px-3.5 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+        <textarea id="newCardBack" rows="2" placeholder="Arka Yüz (Kısa, akılda kalıcı cevap veya hafıza ipucu)" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
+        <div class="flex justify-end gap-2">
+          <button id="cancelNewCardBtn" class="px-4 py-1.5 rounded-lg text-sm text-slate-600 hover:bg-slate-100">Vazgeç</button>
+          <button id="saveNewCardBtn" class="px-4 py-1.5 rounded-lg bg-brand-600 text-white text-sm font-semibold hover:bg-brand-700">Kartı Kaydet</button>
+        </div>
+      </div>
+
+      <!-- Filters -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="cardCourseFilter" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs sm:text-sm font-medium">
+            <option value="Tümü">Tüm Dersler</option>
+            <option value="Anatomi">Anatomi</option>
+            <option value="Fizyoloji">Fizyoloji</option>
+            <option value="Biyokimya">Biyokimya</option>
+            <option value="Histoloji">Histoloji</option>
+            <option value="Mikrobiyoloji">Mikrobiyoloji</option>
+          </select>
+          <select id="cardStatusFilter" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs sm:text-sm font-medium">
+            <option value="all">Tüm Kartlar</option>
+            <option value="review">Tekrar Gerekenler</option>
+            <option value="mastered">Öğrenilenler</option>
+          </select>
+        </div>
+        <div id="cardDeckCounter" class="text-xs font-semibold text-slate-500"></div>
+      </div>
+
+      <!-- 3D Flip Card Stage -->
+      <div id="flashcardStage" class="max-w-2xl mx-auto space-y-4">
+        <div class="perspective-1000 w-full">
+          <div id="flipCardInner" class="flip-inner w-full min-h-[280px] sm:min-h-[300px] cursor-pointer">
+            <!-- Front -->
+            <div class="flip-face absolute inset-0 bg-white rounded-3xl border border-slate-200 card-shadow p-6 sm:p-8 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span id="fcCourseBadge" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-brand-50 text-brand-700"></span>
+                <span id="fcStatusBadge" class="text-[11px] font-semibold px-2 py-0.5 rounded bg-slate-100 text-slate-500"></span>
+              </div>
+              <div class="text-center my-auto py-4">
+                <span class="text-[11px] uppercase tracking-widest font-bold text-slate-400">SORU / KAVRAM</span>
+                <h2 id="fcFrontText" class="text-lg sm:text-2xl font-bold text-slate-900 mt-2 leading-snug"></h2>
+              </div>
+              <div class="text-center text-xs text-slate-400 flex items-center justify-center gap-1">
+                <i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i> Cevabı görmek için tıkla veya Boşluk'a bas
+              </div>
+            </div>
+            <!-- Back -->
+            <div class="flip-face flip-back absolute inset-0 bg-gradient-to-br from-brand-700 to-sky-800 text-white rounded-3xl card-shadow p-6 sm:p-8 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/15">CEVAP &amp; ÖZET</span>
+                <span id="fcCourseBadgeBack" class="text-xs text-brand-100"></span>
+              </div>
+              <div class="text-center my-auto py-4">
+                <p id="fcBackText" class="text-base sm:text-xl font-semibold leading-relaxed"></p>
+                <p id="fcTipText" class="text-xs text-amber-200 mt-3 font-medium"></p>
+              </div>
+              <div class="text-center text-xs text-brand-100/80">Aşağıdan hâkimiyetini puanla</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rating Controls -->
+        <div class="grid grid-cols-4 gap-2">
+          <button data-rate="again" class="fc-rate-btn py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs sm:text-sm font-semibold transition">1 · Tekrar</button>
+          <button data-rate="hard" class="fc-rate-btn py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200 text-xs sm:text-sm font-semibold transition">2 · Zor</button>
+          <button data-rate="good" class="fc-rate-btn py-2.5 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200 text-xs sm:text-sm font-semibold transition">3 · İyi</button>
+          <button data-rate="easy" class="fc-rate-btn py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 text-xs sm:text-sm font-semibold transition">4 · Kolay</button>
+        </div>
+
+        <div class="flex items-center justify-between pt-1">
+          <button id="fcPrevBtn" class="px-4 py-2 rounded-xl border border-slate-200 bg-white text-sm font-semibold text-slate-600 hover:bg-slate-50">← Önceki</button>
+          <button id="fcDeleteBtn" class="text-xs text-slate-400 hover:text-rose-600 flex items-center gap-1"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i> Kartı Sil</button>
+          <button id="fcNextBtn" class="px-4 py-2 rounded-xl border border-slate-200 bg-white text-sm font-semibold text-slate-600 hover:bg-slate-50">Sonraki →</button>
+        </div>
+      </div>
+
+      <div id="fcEmptyState" class="hidden max-w-md mx-auto text-center py-12 bg-white rounded-2xl border border-slate-200 p-6">
+        <p class="text-sm font-semibold text-slate-700">Bu filtreye uygun kart bulunamadı.</p>
+        <p class="text-xs text-slate-500 mt-1">Filtreyi değiştir veya yeni bir kart ekle.</p>
+      </div>
+    </section>
+
+    <!-- TAB 6: DIAGRAMS & MIND MAPS -->
+    <section id="tab-diagrams" class="tab-panel hidden fade-in space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-xl font-extrabold text-slate-900">İnteraktif Şemalar &amp; Akış Haritaları</h1>
+          <p class="text-sm text-slate-500">Eklediğin slaytlardan otomatik kavram akışı oluşur; istersen kendi özel şemanı da kurabilirsin.</p>
+        </div>
+        <button id="toggleSchemaFormBtn" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition shadow-sm shrink-0">
+          <i data-lucide="plus" class="w-4 h-4"></i> Yeni Şema Oluştur
+        </button>
+      </div>
+
+      <!-- Custom Schema Form -->
+      <div id="schemaFormWrap" class="hidden bg-white rounded-2xl border border-brand-200 p-5 card-shadow space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <input id="newSchemaTitle" type="text" placeholder="Şema / Yolak Başlığı (Örn: Glikoliz Basamakları)" class="sm:col-span-2 px-3.5 py-2 rounded-xl border border-slate-200 text-sm" />
+          <input id="newSchemaCourse" list="courseSuggestions" type="text" placeholder="Ders (Örn: Biyokimya)" class="px-3.5 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Adımları her satıra bir tane yaz (Başlık | Kısa Açıklama)</label>
+          <textarea id="newSchemaSteps" rows="4" placeholder="Başlangıç | Önemli tetikleyici veya substrat&#10;Ara Basamak | Enzim veya mekanizma&#10;Sonuç | Klinik etki veya ürün" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm font-mono"></textarea>
+        </div>
+        <div class="flex justify-end gap-2">
+          <button id="cancelSchemaBtn" class="px-4 py-1.5 rounded-lg text-sm text-slate-600 hover:bg-slate-100">Vazgeç</button>
+          <button id="saveSchemaBtn" class="px-4 py-1.5 rounded-lg bg-brand-600 text-white text-sm font-semibold hover:bg-brand-700">Şemayı Oluştur</button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2" id="diagramSwitcher"></div>
+
+      <div id="diagramPanel" class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 card-shadow space-y-5">
+        <div id="diagramCanvas"></div>
+
+        <!-- Node Detail Callout -->
+        <div id="diagramDetailBox" class="hidden rounded-2xl bg-brand-50/70 border border-brand-200 p-4 flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center shrink-0 mt-0.5">
+            <i data-lucide="lightbulb" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h4 id="diagDetailTitle" class="text-sm font-bold text-brand-900"></h4>
+            <p id="diagDetailText" class="text-sm text-slate-700 mt-0.5 leading-relaxed"></p>
+            <p id="diagDetailPearl" class="text-xs font-semibold text-amber-800 bg-amber-100/80 inline-block px-2 py-0.5 rounded mt-2"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <datalist id="courseSuggestions">
+    <option value="Anatomi"></option>
+    <option value="Fizyoloji"></option>
+    <option value="Biyokimya"></option>
+    <option value="Histoloji"></option>
+    <option value="Mikrobiyoloji"></option>
+    <option value="Patoloji"></option>
+    <option value="Farmakoloji"></option>
+    <option value="Tıbbi Genetik"></option>
+  </datalist>
+
+  <!-- Committee Name Modal -->
+  <div id="committeeModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 card-shadow space-y-4 fade-in">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-extrabold text-slate-900">Kurul Adını Belirle</h3>
+        <button id="closeCommitteeBtn" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <input id="committeeNameInput" type="text" placeholder="Örn: Sinir Sistemi Kurulu / Kurul 4" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+      <div class="flex justify-end gap-2">
+        <button id="saveCommitteeBtn" class="px-5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold">Kaydet</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Home Screen Install Modal -->
+  <div id="installModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 card-shadow space-y-4 fade-in">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <img src="data:image/png;base64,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" alt="KurulAI" class="w-11 h-11 rounded-xl shadow-sm" />
+          <div>
+            <h3 class="text-base font-extrabold text-slate-900">KurulAI'yı Ana Ekrana Ekle</h3>
+            <p class="text-[11px] text-slate-500">Tam ekran uygulama gibi açılır</p>
+          </div>
+        </div>
+        <button id="closeInstallBtn" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+
+      <button id="nativeInstallBtn" class="hidden w-full py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-bold transition shadow-sm flex items-center justify-center gap-2">
+        <i data-lucide="download" class="w-4 h-4"></i> Uygulama Olarak Yükle
+      </button>
+
+      <div class="space-y-2.5 text-xs text-slate-700">
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">
+          <div class="font-bold text-slate-900 flex items-center gap-1.5"><i data-lucide="tablet" class="w-4 h-4 text-brand-600"></i> iPad / iPhone (Safari)</div>
+          <ol class="list-decimal list-inside space-y-1 text-slate-600">
+            <li>Bu dosyayı <b>Safari</b>'de aç.</li>
+            <li>Üstteki veya alttaki <b>Paylaş</b> (yukarı ok) simgesine dokun.</li>
+            <li><b>Ana Ekrana Ekle</b>'yi seç → <b>Ekle</b>'ye bas.</li>
+          </ol>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">
+          <div class="font-bold text-slate-900 flex items-center gap-1.5"><i data-lucide="smartphone" class="w-4 h-4 text-sky-600"></i> Android / Masaüstü (Chrome)</div>
+          <ol class="list-decimal list-inside space-y-1 text-slate-600">
+            <li>Sağ üstteki <b>⋮ Menü</b> simgesine dokun.</li>
+            <li><b>Ana ekrana ekle</b> veya <b>KurulAI'yı yükle</b> seçeneğine bas.</li>
+          </ol>
+        </div>
+      </div>
+
+      <p class="text-[11px] text-slate-400">Ana ekrandan açtığında adres çubuğu olmadan tam ekran çalışır; verilerin bu cihazda saklanır.</p>
+    </div>
+  </div>
+
+  <!-- Quick Add Modal -->
+  <div id="quickAddModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 card-shadow space-y-4 fade-in">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-extrabold text-slate-900">Ne eklemek istersin?</h3>
+        <button id="closeQuickAddBtn" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="space-y-2.5">
+        <button onclick="openSlideAdder()" class="w-full p-3.5 rounded-xl border border-slate-200 hover:border-brand-500 hover:bg-brand-50/50 text-left transition flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center shrink-0"><i data-lucide="file-text" class="w-5 h-5"></i></div>
+          <div>
+            <div class="text-sm font-bold text-slate-900">Yeni Slayt / Ders Notu</div>
+            <div class="text-xs text-slate-500">Yapıştır veya .txt yükle → otomatik özet, kart ve soru</div>
+          </div>
+        </button>
+        <button onclick="openExamAdder()" class="w-full p-3.5 rounded-xl border border-slate-200 hover:border-sky-500 hover:bg-sky-50/50 text-left transition flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center shrink-0"><i data-lucide="scan-search" class="w-5 h-5"></i></div>
+          <div>
+            <div class="text-sm font-bold text-slate-900">Çıkmış Soru (Tek veya Toplu)</div>
+            <div class="text-xs text-slate-500">Hoca soru dilini ve çeldiricileri otomatik analiz et</div>
+          </div>
+        </button>
+        <button onclick="openCardAdder()" class="w-full p-3.5 rounded-xl border border-slate-200 hover:border-amber-500 hover:bg-amber-50/50 text-left transition flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0"><i data-lucide="layers" class="w-5 h-5"></i></div>
+          <div>
+            <div class="text-sm font-bold text-slate-900">Hızlı Flaş Kart</div>
+            <div class="text-xs text-slate-500">Unuttuğun bir bilgiyi saniyede desteye ekle</div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings / Data Modal -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 card-shadow space-y-4 fade-in">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-extrabold text-slate-900">Veri Yönetimi &amp; Yedekleme</h3>
+        <button id="closeSettingsBtn" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <p class="text-xs text-slate-600 leading-relaxed">Tüm slaytların, çıkmış soruların, flaş kartların ve ilerlemen bu tarayıcıda saklanır. Harici sunucuya veya API anahtarına ihtiyaç duymadan çalışır.</p>
+      <div class="space-y-2.5">
+        <button id="exportJsonBtn" class="w-full px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold flex items-center justify-center gap-2 transition">
+          <i data-lucide="download" class="w-4 h-4"></i> Tüm Verileri JSON Yedekle
+        </button>
+        <label class="w-full px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer transition">
+          <i data-lucide="upload" class="w-4 h-4"></i> Yedekten Geri Yükle (.json)
+          <input id="importJsonInput" type="file" accept=".json" class="hidden" />
+        </label>
+        <button id="resetDataBtn" class="w-full px-4 py-2 rounded-xl text-rose-600 hover:bg-rose-50 text-xs font-semibold border border-rose-200 transition">
+          Tüm Verileri Temizle (Sıfırdan Başla)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed bottom-4 right-4 z-50 space-y-2 max-w-xs"></div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <span>KurulAI · Tıp 2. Sınıf Akıllı Kurul Hazırlık Platformu (Eklediğin slayt ve çıkmışlarla şekillenir)</span>
+      <span class="text-slate-400">Analizler tarayıcı içi kural tabanlı akıllı motor ile anında çalışır.</span>
+    </div>
+  </footer>
+
+<script>
+const STORAGE_KEY = 'kurul_ai_tip2_v2';
+const DEFAULT_COURSES = ['Anatomi', 'Fizyoloji', 'Biyokimya', 'Histoloji', 'Mikrobiyoloji', 'Patoloji', 'Farmakoloji', 'Tıbbi Genetik'];
+
+const COURSE_COLORS = {
+  Anatomi: { bg: 'bg-indigo-50', text: 'text-indigo-700', border: 'border-indigo-200', hex: '#4f46e5' },
+  Fizyoloji: { bg: 'bg-teal-50', text: 'text-teal-700', border: 'border-teal-200', hex: '#0d9488' },
+  Biyokimya: { bg: 'bg-amber-50', text: 'text-amber-700', border: 'border-amber-200', hex: '#d97706' },
+  Histoloji: { bg: 'bg-rose-50', text: 'text-rose-700', border: 'border-rose-200', hex: '#e11d48' },
+  Mikrobiyoloji: { bg: 'bg-sky-50', text: 'text-sky-700', border: 'border-sky-200', hex: '#0284c7' },
+  Patoloji: { bg: 'bg-purple-50', text: 'text-purple-700', border: 'border-purple-200', hex: '#9333ea' },
+  Farmakoloji: { bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200', hex: '#059669' },
+  'Tıbbi Genetik': { bg: 'bg-fuchsia-50', text: 'text-fuchsia-700', border: 'border-fuchsia-200', hex: '#c026d3' }
+};
+
+function getAllActiveCourses() {
+  const fromData = new Set([
+    ...state.slides.map(x => x.course),
+    ...state.questions.map(x => x.course),
+    ...state.flashcards.map(x => x.course),
+    ...(state.schemas || []).map(x => x.course)
+  ].filter(Boolean));
+  return fromData.size ? [...fromData] : ['Anatomi', 'Fizyoloji', 'Biyokimya', 'Histoloji', 'Mikrobiyoloji'];
+}
+
+function syncCourseFilterOptions() {
+  const courses = [...new Set([...DEFAULT_COURSES, ...getAllActiveCourses()])];
+  ['slideCourseFilter', 'quizCourseSelect', 'cardCourseFilter'].forEach(id => {
+    const sel = document.getElementById(id);
+    if (!sel) return;
+    const prev = sel.value || 'Tümü';
+    const allLabel = id === 'quizCourseSelect' ? 'Tüm Dersler (Karma Kurul)' : 'Tüm Dersler';
+    sel.innerHTML = `<option value="Tümü">${allLabel}</option>` + courses.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
+    if ([...sel.options].some(o => o.value === prev)) sel.value = prev;
+  });
+}
+
+function getDefaultData() {
+  return {
+    committeeName: 'Kurulunu Adlandır',
+    slides: [],
+    questions: [],
+    flashcards: [],
+    schemas: [],
+    stats: {
+      totalAnswered: 0,
+      totalCorrect: 0,
+      wrongIds: []
+    }
+  };
+}
+
+let state = loadState();
+let activeTab = 'dashboard';
+let courseChart = null;
+let styleChart = null;
+
+// Quiz runtime state
+let quiz = {
+  questions: [],
+  idx: 0,
+  answers: {},
+  mode: 'learn',
+  seconds: 0,
+  timerId: null
+};
+
+// Flashcard runtime state
+let fcIdx = 0;
+let fcFlipped = false;
+
+// Active diagram
+let activeDiagram = null;
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.slides) && Array.isArray(parsed.questions) && Array.isArray(parsed.flashcards)) {
+        if (!parsed.stats) parsed.stats = { totalAnswered: 0, totalCorrect: 0, wrongIds: [] };
+        if (!parsed.schemas) parsed.schemas = [];
+        if (!parsed.committeeName) parsed.committeeName = 'Kurulunu Adlandır';
+        return parsed;
+      }
+    }
+  } catch (e) {}
+  return getDefaultData();
+}
+
+function saveState() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (e) {}
+}
+
+function showToast(msg, type = 'success') {
+  const c = document.getElementById('toastContainer');
+  const el = document.createElement('div');
+  const styles = type === 'error'
+    ? 'bg-rose-600 text-white'
+    : type === 'info'
+      ? 'bg-slate-900 text-white'
+      : 'bg-brand-700 text-white';
+  el.className = `toast-enter px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold shadow-lg flex items-center gap-2 ${styles}`;
+  el.innerHTML = `<span>${escapeHtml(msg)}</span>`;
+  c.appendChild(el);
+  setTimeout(() => { el.style.opacity = '0'; el.style.transition = 'opacity .3s'; setTimeout(() => el.remove(), 300); }, 2800);
+}
+
+function escapeHtml(s) {
+  return String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+}
+
+function courseBadgeClass(course) {
+  const c = COURSE_COLORS[course] || { bg: 'bg-slate-100', text: 'text-slate-700', border: 'border-slate-200' };
+  return `${c.bg} ${c.text} ${c.border}`;
+}
+
+/* ==================== NLP / HEURISTIC AI ENGINE ==================== */
+function classifyQuestionStyle(stem) {
+  const t = (stem || '').toLowerCase();
+  if (/değildir|yanlıştır|yer almaz|bulunmaz|beklenmez|olmaz|söylenemez|gözlenmez|içermez/.test(t)) {
+    return 'Olumsuz Kök (Yanlıştır/Değildir)';
+  }
+  if (/yaşında|başvuran|hasta|acil|öykü|muayene|şikayet|bulgu|saptanıyor/.test(t)) {
+    return 'Klinik Vaka / Hasta Sorusu';
+  }
+  if (/en sık|altın standart|en spesifik|en duyarlı|ilk tercih|en karakteristik|en önemli/.test(t)) {
+    return 'En Sık / Altın Standart';
+  }
+  if (/neden|mekanizma|etki|artırır|azaltır|aktive|inhibe|sonucu|sağlar/.test(t)) {
+    return 'Mekanizma / Neden-Sonuç';
+  }
+  return 'Doğrudan Bilgi';
+}
+
+function summarizeSlideText(text, title, course) {
+  const cleaned = text.replace(/\r/g, '\n').replace(/\s+/g, ' ').trim();
+  const rawSentences = text
+    .split(/[\n]+|(?<=[.!?])\s+/)
+    .map(s => s.replace(/^[\-\•\*\d\.\)\s]+/, '').trim())
+    .filter(s => s.length >= 22 && s.length <= 280);
+
+  const highYieldRegex = /(en sık|en önemli|altın standart|spesifik|karakteristik|patognomonik|neden olur|yol açar|eksikliğinde|artırır|azalır|azaltır|inhibe|aktive|salgılar|besler|bulunur|oluşur|değildir|tedavi|sendrom|hastalık|tip [iv123]+|sa |av |lad|rca|v\.|a\.|m\.|kural|yasa)/i;
+
+  const scored = rawSentences.map(s => {
+    let score = 0;
+    if (highYieldRegex.test(s)) score += 3;
+    if (/\d+%?/.test(s)) score += 1.5;
+    if (/[A-ZÇĞİÖŞÜ]{2,}/.test(s)) score += 1;
+    if (s.includes(':')) score += 1;
+    if (s.length >= 35 && s.length <= 160) score += 1;
+    return { s, score };
+  });
+
+  scored.sort((a, b) => b.score - a.score);
+  const picked = [];
+  for (const item of scored) {
+    if (picked.length >= 5) break;
+    if (!picked.some(p => p.slice(0, 28).toLowerCase() === item.s.slice(0, 28).toLowerCase())) {
+      picked.push(item.s);
+    }
+  }
+  if (picked.length === 0) picked.push(cleaned.slice(0, 180));
+
+  // Extract medical keywords (capitalized abbreviations or key terms)
+  const wordMatches = cleaned.match(/\b[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜa-zçğıöşü0-9\-]{2,}\b/g) || [];
+  const stopWords = new Set(['Bir', 'İçin', 'Bu', 'Ve', 'Veya', 'İle', 'Olarak', 'Aşağıdaki', 'Ancak', 'Daha', 'Çok', 'Her', 'Bunun', 'Diğer', 'Olan', 'En', 'Ama', 'Gibi', 'Sadece', 'Genellikle']);
+  const freq = {};
+  wordMatches.forEach(w => { if (!stopWords.has(w) && w.length <= 22) freq[w] = (freq[w] || 0) + 1; });
+  const keywords = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 5).map(x => x[0]);
+
+  const mnemonic = keywords.length >= 2
+    ? `Anahtar odak: ${keywords.slice(0, 3).join(' → ')} bağlantısını aklında tut.`
+    : `${title} konusunda ilk ${picked[0].split(' ').slice(0, 4).join(' ')}… ifadesine dikkat et.`;
+
+  // Build auto flashcards
+  const generatedCards = picked.slice(0, 2).map((bullet, idx) => {
+    const words = bullet.split(' ');
+    const splitAt = Math.min(Math.max(3, Math.floor(words.length * 0.45)), words.length - 2);
+    const clue = words.slice(0, splitAt).join(' ');
+    const rest = words.slice(splitAt).join(' ');
+    return {
+      id: `fc-${Date.now()}-${idx}`,
+      course,
+      front: `${title}: "${clue}..." — Devamı / kritik özelliği nedir?`,
+      back: bullet,
+      tip: `Anahtar: ${keywords[0] || course}`,
+      status: 'review'
+    };
+  });
+
+  // Build 1 auto MCQ from first strong sentence
+  const otherTerms = state.slides.flatMap(s => s.keywords || []).filter(k => !keywords.includes(k));
+  const poolDistractors = [...new Set([...otherTerms, 'Atriyal natriüretik peptid', 'Kalsiyum kanalı', 'Bazal lamina', 'Beta-1 reseptör', 'Vagus siniri'])];
+  const answerText = picked[0].length > 95 ? picked[0].slice(0, 92) + '...' : picked[0];
+  const opts = [
+    answerText,
+    `Bu süreç ${course} mekanizmalarından tamamen bağımsızdır`,
+    `${poolDistractors[0] || 'Tip I kollajen'} eksikliğinde doğrudan artar`,
+    `Normal koşullarda yalnızca fetüs döneminde aktiftir`,
+    `${poolDistractors[1] || 'ApoE'} tarafından geri dönüşsüz inhibe edilir`
+  ];
+  // Shuffle options while tracking correct index
+  const indexed = opts.map((t, i) => ({ t, ok: i === 0 })).sort(() => Math.random() - 0.5);
+  const generatedQuiz = {
+    id: `q-${Date.now()}`,
+    course,
+    year: 'Slayt Üretimi',
+    stem: `"${title}" konusuyla ilgili aşağıdaki ifadelerden hangisi doğrudur?`,
+    options: indexed.map(x => x.t),
+    answer: indexed.findIndex(x => x.ok),
+    explanation: `Eklediğin slayttan çıkarılan yüksek verimli bilgi: ${picked[0]}`,
+    style: 'Doğrudan Bilgi',
+    source: 'Slayttan Üretildi'
+  };
+
+  return { bullets: picked, keywords, mnemonic, generatedCards, generatedQuiz };
+}
+
+/* ==================== NAVIGATION ==================== */
+function switchTab(tab) {
+  activeTab = tab;
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+  const target = document.getElementById(`tab-${tab}`);
+  if (target) target.classList.remove('hidden');
+
+  document.querySelectorAll('.nav-btn').forEach(btn => {
+    const isAct = btn.dataset.tab === tab;
+    btn.className = btn.closest('#desktopNav')
+      ? `nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5 whitespace-nowrap ${isAct ? 'bg-white text-brand-700 shadow-sm font-semibold' : 'text-slate-600 hover:text-slate-900'}`
+      : `nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap ${isAct ? 'bg-brand-600 text-white shadow-sm' : 'text-slate-600 bg-slate-100'}`;
+  });
+
+  if (tab === 'dashboard') renderDashboard();
+  if (tab === 'slides') renderSlides();
+  if (tab === 'exams') renderExams();
+  if (tab === 'quiz') updateQuizSetupCounts();
+  if (tab === 'flashcards') renderFlashcard();
+  if (tab === 'diagrams') renderDiagram(activeDiagram);
+
+  if (window.lucide) lucide.createIcons();
+}
+
+/* ==================== DASHBOARD ==================== */
+function renderDashboard() {
+  const mastered = state.flashcards.filter(c => c.status === 'mastered').length;
+  const reviewCount = state.flashcards.length - mastered;
+  const accuracy = state.stats.totalAnswered > 0 ? Math.round((state.stats.totalCorrect / state.stats.totalAnswered) * 100) : 0;
+  const cardPct = state.flashcards.length > 0 ? Math.round((mastered / state.flashcards.length) * 100) : 0;
+  const readiness = state.stats.totalAnswered > 0 ? Math.round(accuracy * 0.6 + cardPct * 0.4) : cardPct;
+
+  const kpis = [
+    { label: 'Özetlenen Slayt', val: state.slides.length, sub: 'Yüksek verimli not', icon: 'file-text', color: 'text-indigo-600 bg-indigo-50' },
+    { label: 'Çıkmış / Soru Bankası', val: state.questions.length, sub: '5 şıklı kurul formatı', icon: 'scan-search', color: 'text-sky-600 bg-sky-50' },
+    { label: 'Tekrar Kartı', val: reviewCount, sub: `${mastered} kart öğrenildi`, icon: 'layers', color: 'text-amber-600 bg-amber-50' },
+    { label: 'Test Başarısı', val: state.stats.totalAnswered ? `%${accuracy}` : '—', sub: `${state.stats.totalAnswered} soru çözüldü`, icon: 'target', color: 'text-brand-600 bg-brand-50' }
+  ];
+
+  document.getElementById('kpiGrid').innerHTML = kpis.map(k => `
+    <div class="bg-white rounded-2xl p-4 border border-slate-200/80 card-shadow flex items-start justify-between gap-2">
+      <div>
+        <p class="text-xs font-medium text-slate-500">${k.label}</p>
+        <p class="text-2xl font-extrabold text-slate-900 mt-1">${k.val}</p>
+        <p class="text-[11px] text-slate-400 mt-0.5">${k.sub}</p>
+      </div>
+      <div class="w-9 h-9 rounded-xl ${k.color} flex items-center justify-center shrink-0">
+        <i data-lucide="${k.icon}" class="w-4 h-4"></i>
+      </div>
+    </div>
+  `).join('');
+
+  document.getElementById('activeCommitteeLabel').textContent = state.committeeName || 'Kurulunu Adlandır';
+  syncCourseFilterOptions();
+  document.getElementById('readinessText').textContent = `%${readiness}`;
+  document.getElementById('readinessBar').style.width = `${readiness}%`;
+
+  const actions = [
+    { title: `${reviewCount} flaş kartı hızlıca tekrar et`, meta: '~3 dk · Aktif hatırlama', tab: 'flashcards', badge: 'Öncelik' },
+    { title: '10 soruluk karma kurul testi çöz', meta: 'Sınav formatında pratik', tab: 'quiz', badge: 'Pratik' },
+    { title: 'Hocaların soru sorma dilini incele', meta: `${state.questions.length} soru analiz edildi`, tab: 'exams', badge: 'Analiz' }
+  ];
+  document.getElementById('todayActionList').innerHTML = actions.map(a => `
+    <button onclick="switchTab('${a.tab}')" class="w-full text-left p-3 rounded-xl border border-slate-100 hover:border-brand-200 hover:bg-brand-50/40 transition flex items-center justify-between gap-2">
+      <div>
+        <p class="text-xs sm:text-sm font-semibold text-slate-800">${a.title}</p>
+        <p class="text-[11px] text-slate-400">${a.meta}</p>
+      </div>
+      <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 shrink-0">${a.badge}</span>
+    </button>
+  `).join('');
+
+  // Golden pearls
+  const pearls = state.slides.flatMap(sl => sl.bullets.slice(0, 1).map(b => ({ course: sl.course, title: sl.title, text: b }))).slice(0, 6);
+  document.getElementById('goldenPearlsGrid').innerHTML = pearls.length ? pearls.map(p => `
+    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
+      <div class="flex items-center justify-between gap-2">
+        <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border ${courseBadgeClass(p.course)}">${escapeHtml(p.course)}</span>
+        <span class="text-[11px] text-slate-400 truncate">${escapeHtml(p.title)}</span>
+      </div>
+      <p class="text-xs text-slate-700 leading-relaxed">${escapeHtml(p.text)}</p>
+    </div>
+  `).join('') : `
+    <div class="col-span-full rounded-xl border border-dashed border-slate-300 bg-slate-50/60 p-6 text-center space-y-2">
+      <p class="text-sm font-semibold text-slate-700">Henüz slayt eklemedin.</p>
+      <p class="text-xs text-slate-500">İlk slayt notunu eklediğinde en yüksek verimli altın bilgiler burada otomatik listelenecek.</p>
+      <button onclick="openSlideAdder()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition mt-1">
+        <i data-lucide="plus" class="w-3.5 h-3.5"></i> İlk Slaytı Ekle
+      </button>
+    </div>
+  `;
+
+  renderCourseChart();
+  if (window.lucide) lucide.createIcons();
+}
+
+function renderCourseChart() {
+  const ctx = document.getElementById('courseWeightChart');
+  if (!ctx || typeof Chart === 'undefined') return;
+  const activeCourses = getAllActiveCourses();
+  const qCounts = activeCourses.map(c => state.questions.filter(q => q.course === c).length);
+  const sCounts = activeCourses.map(c => state.slides.filter(s => s.course === c).length);
+  if (courseChart) courseChart.destroy();
+  courseChart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: activeCourses,
+      datasets: [
+        { label: 'Çıkmış / Test Sorusu', data: qCounts, backgroundColor: '#0d9488', borderRadius: 6 },
+        { label: 'Özet Slayt', data: sCounts, backgroundColor: '#38bdf8', borderRadius: 6 }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { position: 'top', labels: { boxWidth: 12, font: { family: 'Inter', size: 12 } } } },
+      scales: {
+        y: { beginAtZero: true, ticks: { stepSize: 1 }, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+}
+
+/* ==================== SLIDES ==================== */
+function renderSlides() {
+  const filter = document.getElementById('slideCourseFilter').value;
+  const list = filter === 'Tümü' ? state.slides : state.slides.filter(s => s.course === filter);
+  const container = document.getElementById('slidesList');
+
+  if (list.length === 0) {
+    container.innerHTML = `<div class="col-span-2 bg-white rounded-2xl p-10 text-center border border-slate-200"><p class="text-sm font-semibold text-slate-700">Henüz slayt eklenmedi.</p><p class="text-xs text-slate-400 mt-1">Yukarıdaki kutuya ilk slayt metnini yapıştırıp "Özetle ve Kurula Ekle"ye bas; özet, flaş kart ve test sorusu anında oluşsun.</p></div>`;
+    return;
+  }
+
+  container.innerHTML = list.map(sl => `
+    <article class="bg-white rounded-2xl p-5 border border-slate-200/80 card-shadow flex flex-col justify-between gap-4">
+      <div class="space-y-3">
+        <div class="flex items-start justify-between gap-2">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border ${courseBadgeClass(sl.course)}">${escapeHtml(sl.course)}</span>
+              ${sl.isSample ? '<span class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-slate-100 text-slate-500">Örnek</span>' : '<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Senin Slaytın</span>'}
+            </div>
+            <h3 class="text-base font-bold text-slate-900">${escapeHtml(sl.title)}</h3>
+          </div>
+          <button onclick="deleteSlide('${sl.id}')" title="Slaytı Sil" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+        </div>
+
+        <ul class="space-y-1.5">
+          ${sl.bullets.map(b => `
+            <li class="text-xs sm:text-sm text-slate-700 flex items-start gap-2 leading-relaxed">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-500 mt-1.5 shrink-0"></span>
+              <span>${escapeHtml(b)}</span>
+            </li>
+          `).join('')}
+        </ul>
+
+        ${sl.mnemonic ? `
+          <div class="rounded-xl bg-amber-50 border border-amber-200/80 px-3 py-2 text-xs text-amber-900">
+            <span class="font-bold">💡 Hafıza İpucu:</span> ${escapeHtml(sl.mnemonic)}
+          </div>
+        ` : ''}
+      </div>
+
+      <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap gap-1">
+          ${(sl.keywords || []).slice(0, 4).map(k => `<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600">#${escapeHtml(k)}</span>`).join('')}
+        </div>
+        <button onclick="createCardFromSlide('${sl.id}')" class="text-xs font-semibold text-brand-700 hover:text-brand-800 flex items-center gap-1">
+          <i data-lucide="layers" class="w-3.5 h-3.5"></i> Karta Ekle
+        </button>
+      </div>
+    </article>
+  `).join('');
+
+  if (window.lucide) lucide.createIcons();
+}
+
+function deleteSlide(id) {
+  state.slides = state.slides.filter(s => s.id !== id);
+  saveState();
+  renderSlides();
+  showToast('Slayt kaldırıldı.', 'info');
+}
+
+function createCardFromSlide(id) {
+  const sl = state.slides.find(s => s.id === id);
+  if (!sl) return;
+  state.flashcards.unshift({
+    id: `fc-${Date.now()}`,
+    course: sl.course,
+    front: `${sl.title} konusunda sınavda en çok çıkan kritik nokta nedir?`,
+    back: sl.bullets[0],
+    tip: sl.mnemonic || '',
+    status: 'review'
+  });
+  saveState();
+  showToast('Slayttan flaş kart oluşturuldu!');
+}
+
+/* ==================== EXAMS ANALYZER ==================== */
+function renderExams() {
+  const styleCounts = {};
+  const trapHits = {};
+  const trapRegexList = ['değildir', 'yanlıştır', 'en sık', 'altın standart', 'yer almaz', 'bulunmaz', 'sadece', 'yalnızca', 'eksikliğinde', 'dışında'];
+
+  state.questions.forEach(q => {
+    const st = q.style || classifyQuestionStyle(q.stem);
+    styleCounts[st] = (styleCounts[st] || 0) + 1;
+    const low = q.stem.toLowerCase();
+    trapRegexList.forEach(w => { if (low.includes(w)) trapHits[w] = (trapHits[w] || 0) + 1; });
+  });
+
+  // Chart
+  const ctx = document.getElementById('questionStyleChart');
+  if (ctx && typeof Chart !== 'undefined') {
+    if (styleChart) styleChart.destroy();
+    const labels = Object.keys(styleCounts);
+    const data = Object.values(styleCounts);
+    styleChart = new Chart(ctx, {
+      type: 'doughnut',
+      data: {
+        labels,
+        datasets: [{ data, backgroundColor: ['#0d9488', '#0284c7', '#d97706', '#e11d48', '#4f46e5'], borderWidth: 2, borderColor: '#fff' }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { family: 'Inter', size: 11 } } } },
+        cutout: '58%'
+      }
+    });
+  }
+
+  // Tactics Grid
+  const tactics = {
+    'Olumsuz Kök (Yanlıştır/Değildir)': 'Şıklarda zıt kavramları (sağ/sol, artar/azalır) ve mutlak ifadeleri ("her zaman", "yalnızca") hemen işaretle.',
+    'Klinik Vaka / Hasta Sorusu': 'Uzun metindeki yaş ve ilk bulguyu oku, en sondaki tek cümlelik soru kökünü yakala.',
+    'En Sık / Altın Standart': 'Slaytta kalın yazılan veya tabloda 1. sırada olan etken/damar/belirteci ezberle.',
+    'Mekanizma / Neden-Sonuç': 'Şemalar sekmesindeki akışları (RAAS, CO, AP) oklarla kafanda canlandır.',
+    'Doğrudan Bilgi': 'Flaş kartlarla sayısal değerleri ve organel/enzim isimlerini aktif tekrar et.'
+  };
+  document.getElementById('styleInsightsGrid').innerHTML = Object.entries(styleCounts).map(([st, cnt]) => {
+    const pct = Math.round((cnt / Math.max(1, state.questions.length)) * 100);
+    return `
+      <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-xs font-bold text-slate-800">${escapeHtml(st)}</span>
+          <span class="text-xs font-extrabold text-sky-700">%${pct} (${cnt})</span>
+        </div>
+        <p class="text-[11px] text-slate-600 leading-snug">${tactics[st] || 'Düzenli soru çözerek pekiştir.'}</p>
+      </div>
+    `;
+  }).join('');
+
+  const trapWrap = document.getElementById('trapKeywordsWrap');
+  const sortedTraps = Object.entries(trapHits).sort((a, b) => b[1] - a[1]);
+  trapWrap.innerHTML = sortedTraps.length
+    ? sortedTraps.map(([w, c]) => `<span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-white text-amber-800 border border-amber-300">"${escapeHtml(w)}" × ${c}</span>`).join('')
+    : '<span class="text-xs text-amber-700">Daha fazla çıkmış ekledikçe tuzak kelimeler burada listelenir.</span>';
+
+  renderExamBankList();
+  if (window.lucide) lucide.createIcons();
+}
+
+function renderExamBankList() {
+  const qText = (document.getElementById('examSearchInput').value || '').toLowerCase();
+  const stFilter = document.getElementById('examStyleFilter').value;
+  const filtered = state.questions.filter(q => {
+    const matchStyle = stFilter === 'Tümü' || q.style === stFilter;
+    const matchText = !qText || q.stem.toLowerCase().includes(qText) || q.course.toLowerCase().includes(qText) || q.options.some(o => o.toLowerCase().includes(qText));
+    return matchStyle && matchText;
+  });
+
+  const letters = ['A', 'B', 'C', 'D', 'E'];
+  const el = document.getElementById('examBankList');
+  if (filtered.length === 0) {
+    el.innerHTML = '<p class="text-sm text-slate-500 py-6 text-center">Eşleşen soru bulunamadı.</p>';
+    return;
+  }
+
+  el.innerHTML = filtered.map(q => `
+    <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/40 space-y-2">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border ${courseBadgeClass(q.course)}">${escapeHtml(q.course)}</span>
+          <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200">${escapeHtml(q.style)}</span>
+          <span class="text-[11px] text-slate-400">${escapeHtml(q.year || q.source || '')}</span>
+        </div>
+        <button onclick="deleteQuestion('${q.id}')" class="text-slate-400 hover:text-rose-600"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
+      </div>
+      <p class="text-sm font-semibold text-slate-900">${escapeHtml(q.stem)}</p>
+      <div class="text-xs text-emerald-700 font-semibold">Doğru Cevap: ${letters[q.answer] || 'A'}) ${escapeHtml(q.options[q.answer] || '')}</div>
+      ${q.explanation ? `<p class="text-xs text-slate-600 bg-white rounded-lg p-2.5 border border-slate-200/70"><span class="font-bold">Analiz:</span> ${escapeHtml(q.explanation)}</p>` : ''}
+    </div>
+  `).join('');
+  if (window.lucide) lucide.createIcons();
+}
+
+function deleteQuestion(id) {
+  state.questions = state.questions.filter(q => q.id !== id);
+  state.stats.wrongIds = state.stats.wrongIds.filter(x => x !== id);
+  saveState();
+  renderExams();
+  showToast('Soru silindi.', 'info');
+}
+
+/* ==================== QUIZ SIMULATOR ==================== */
+function updateQuizSetupCounts() {
+  const wc = state.stats.wrongIds.filter(id => state.questions.some(q => q.id === id)).length;
+  document.getElementById('wrongCountBadge').textContent = wc;
+  document.getElementById('startWrongQuizBtn').classList.toggle('hidden', wc === 0);
+}
+
+function showQuizSetup() {
+  clearInterval(quiz.timerId);
+  document.getElementById('quizSetupView').classList.remove('hidden');
+  document.getElementById('quizActiveView').classList.add('hidden');
+  document.getElementById('quizResultView').classList.add('hidden');
+  updateQuizSetupCounts();
+}
+
+function startQuiz(onlyWrong = false) {
+  const course = document.getElementById('quizCourseSelect').value;
+  const count = parseInt(document.getElementById('quizCountSelect').value, 10) || 10;
+  quiz.mode = document.getElementById('quizModeSelect').value;
+
+  let pool = onlyWrong
+    ? state.questions.filter(q => state.stats.wrongIds.includes(q.id))
+    : (course === 'Tümü' ? [...state.questions] : state.questions.filter(q => q.course === course));
+
+  if (pool.length === 0) {
+    showToast('Henüz soru yok. Slayt veya çıkmış ekleyerek başlayabilirsin.', 'error');
+    return;
+  }
+
+  pool = pool.sort(() => Math.random() - 0.5).slice(0, Math.min(count, pool.length));
+  quiz.questions = pool;
+  quiz.idx = 0;
+  quiz.answers = {};
+  quiz.seconds = 0;
+
+  document.getElementById('quizSetupView').classList.add('hidden');
+  document.getElementById('quizResultView').classList.add('hidden');
+  document.getElementById('quizActiveView').classList.remove('hidden');
+
+  clearInterval(quiz.timerId);
+  quiz.timerId = setInterval(() => {
+    quiz.seconds++;
+    const m = String(Math.floor(quiz.seconds / 60)).padStart(2, '0');
+    const s = String(quiz.seconds % 60).padStart(2, '0');
+    document.getElementById('quizTimer').textContent = `${m}:${s}`;
+  }, 1000);
+
+  renderQuizQuestion();
+}
+
+function renderQuizQuestion() {
+  const q = quiz.questions[quiz.idx];
+  const letters = ['A', 'B', 'C', 'D', 'E'];
+  const chosen = quiz.answers[q.id];
+  const showFeedback = quiz.mode === 'learn' && chosen !== undefined;
+
+  document.getElementById('quizProgressLabel').textContent = `Soru ${quiz.idx + 1} / ${quiz.questions.length}`;
+  document.getElementById('quizProgressBar').style.width = `${((quiz.idx + 1) / quiz.questions.length) * 100}%`;
+  const cb = document.getElementById('quizCourseBadge');
+  cb.textContent = q.course;
+  cb.className = `text-xs font-semibold px-2.5 py-0.5 rounded-full border ${courseBadgeClass(q.course)}`;
+
+  document.getElementById('quizStyleTag').textContent = q.style || 'Genel';
+  document.getElementById('quizSourceTag').textContent = q.year || q.source || '';
+  document.getElementById('quizStem').textContent = q.stem;
+
+  document.getElementById('quizOptionsWrap').innerHTML = q.options.map((opt, i) => {
+    let cls = 'border-slate-200 bg-white hover:bg-slate-50 text-slate-800';
+    if (showFeedback) {
+      if (i === q.answer) cls = 'border-emerald-500 bg-emerald-50 text-emerald-900 font-semibold';
+      else if (i === chosen && chosen !== q.answer) cls = 'border-rose-500 bg-rose-50 text-rose-900';
+      else cls = 'border-slate-100 bg-slate-50 text-slate-400';
+    } else if (chosen === i) {
+      cls = 'border-brand-600 bg-brand-50 text-brand-900 font-semibold';
+    }
+    return `
+      <button onclick="selectQuizOption(${i})" class="w-full text-left px-4 py-3 rounded-xl border-2 transition flex items-start gap-3 text-sm ${cls}">
+        <span class="w-6 h-6 rounded-lg bg-black/5 flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">${letters[i]}</span>
+        <span class="leading-snug">${escapeHtml(opt)}</span>
+      </button>
+    `;
+  }).join('');
+
+  const expBox = document.getElementById('quizExplanationBox');
+  if (showFeedback) {
+    expBox.classList.remove('hidden');
+    const ok = chosen === q.answer;
+    const ft = document.getElementById('quizFeedbackTitle');
+    ft.textContent = ok ? '✓ Doğru Cevap!' : `✗ Yanlış — Doğru şık: ${letters[q.answer]}`;
+    ft.className = `text-xs font-bold uppercase tracking-wide ${ok ? 'text-emerald-700' : 'text-rose-700'}`;
+    document.getElementById('quizExplanationText').textContent = q.explanation || 'Bu soruyu notlarına ekleyebilirsin.';
+  } else {
+    expBox.classList.add('hidden');
+  }
+
+  document.getElementById('quizPrevBtn').disabled = quiz.idx === 0;
+  document.getElementById('quizNextBtn').textContent = quiz.idx === quiz.questions.length - 1 ? 'Testi Bitir' : 'Sonraki →';
+
+  document.getElementById('quizNavDots').innerHTML = quiz.questions.map((item, i) => {
+    const a = quiz.answers[item.id];
+    let bg = 'bg-slate-200 text-slate-600';
+    if (i === quiz.idx) bg = 'bg-slate-900 text-white ring-2 ring-brand-400';
+    else if (a !== undefined) {
+      if (quiz.mode === 'learn') bg = a === item.answer ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
+      else bg = 'bg-brand-500 text-white';
+    }
+    return `<button onclick="jumpQuiz(${i})" class="w-7 h-7 rounded-lg text-xs font-bold transition ${bg}">${i + 1}</button>`;
+  }).join('');
+}
+
+function selectQuizOption(optIdx) {
+  const q = quiz.questions[quiz.idx];
+  if (quiz.mode === 'learn' && quiz.answers[q.id] !== undefined) return;
+  quiz.answers[q.id] = optIdx;
+  renderQuizQuestion();
+}
+
+function jumpQuiz(i) {
+  quiz.idx = i;
+  renderQuizQuestion();
+}
+
+function finishQuiz() {
+  clearInterval(quiz.timerId);
+  let correct = 0;
+  const wrongNow = [];
+  quiz.questions.forEach(q => {
+    const a = quiz.answers[q.id];
+    if (a === q.answer) {
+      correct++;
+      state.stats.wrongIds = state.stats.wrongIds.filter(id => id !== q.id);
+    } else {
+      wrongNow.push(q);
+      if (!state.stats.wrongIds.includes(q.id)) state.stats.wrongIds.push(q.id);
+    }
+  });
+  state.stats.totalAnswered += quiz.questions.length;
+  state.stats.totalCorrect += correct;
+  saveState();
+
+  const pct = Math.round((correct / quiz.questions.length) * 100);
+  document.getElementById('quizActiveView').classList.add('hidden');
+  document.getElementById('quizResultView').classList.remove('hidden');
+
+  document.getElementById('resCorrect').textContent = correct;
+  document.getElementById('resWrong').textContent = quiz.questions.length - correct;
+  document.getElementById('resScore').textContent = `%${pct}`;
+  document.getElementById('quizResultTitle').textContent = pct >= 80 ? 'Harika Kurul Performansı!' : pct >= 55 ? 'İyi Yoldasın, Eksikleri Kapat!' : 'Tekrar Zamanı — Pes Etme!';
+  document.getElementById('quizResultSubtitle').textContent = `${quiz.questions.length} sorudan ${correct} doğru (${document.getElementById('quizTimer').textContent})`;
+
+  const letters = ['A', 'B', 'C', 'D', 'E'];
+  document.getElementById('quizReviewList').innerHTML = quiz.questions.map(q => {
+    const a = quiz.answers[q.id];
+    const ok = a === q.answer;
+    return `
+      <div class="p-3 rounded-xl border ${ok ? 'border-emerald-200 bg-emerald-50/50' : 'border-rose-200 bg-rose-50/50'} text-xs space-y-1">
+        <div class="font-bold text-slate-900">${ok ? '✓' : '✗'} ${escapeHtml(q.stem)}</div>
+        <div class="text-slate-600">Senin: <b>${a !== undefined ? letters[a] : 'Boş'}</b> · Doğru: <b class="text-emerald-700">${letters[q.answer]}</b></div>
+        ${q.explanation ? `<div class="text-slate-600">${escapeHtml(q.explanation)}</div>` : ''}
+      </div>
+    `;
+  }).join('');
+
+  document.getElementById('retryWrongBtn').classList.toggle('hidden', wrongNow.length === 0);
+  if (window.lucide) lucide.createIcons();
+}
+
+/* ==================== FLASHCARDS ==================== */
+function getFilteredCards() {
+  const c = document.getElementById('cardCourseFilter').value;
+  const st = document.getElementById('cardStatusFilter').value;
+  return state.flashcards.filter(card => {
+    const mc = c === 'Tümü' || card.course === c;
+    const ms = st === 'all' || card.status === st;
+    return mc && ms;
+  });
+}
+
+function renderFlashcard() {
+  const deck = getFilteredCards();
+  const stage = document.getElementById('flashcardStage');
+  const empty = document.getElementById('fcEmptyState');
+
+  if (deck.length === 0) {
+    stage.classList.add('hidden');
+    empty.classList.remove('hidden');
+    document.getElementById('cardDeckCounter').textContent = '0 kart';
+    return;
+  }
+
+  stage.classList.remove('hidden');
+  empty.classList.add('hidden');
+  if (fcIdx >= deck.length) fcIdx = 0;
+  if (fcIdx < 0) fcIdx = deck.length - 1;
+
+  const card = deck[fcIdx];
+  fcFlipped = false;
+  document.getElementById('flipCardInner').classList.remove('is-flipped');
+
+  document.getElementById('cardDeckCounter').textContent = `Kart ${fcIdx + 1} / ${deck.length}`;
+  const cb = document.getElementById('fcCourseBadge');
+  cb.textContent = card.course;
+  cb.className = `text-xs font-semibold px-2.5 py-1 rounded-full border ${courseBadgeClass(card.course)}`;
+  document.getElementById('fcCourseBadgeBack').textContent = card.course;
+
+  const sb = document.getElementById('fcStatusBadge');
+  sb.textContent = card.status === 'mastered' ? 'Öğrenildi ✓' : 'Tekrar Et';
+  sb.className = `text-[11px] font-semibold px-2 py-0.5 rounded ${card.status === 'mastered' ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}`;
+
+  document.getElementById('fcFrontText').textContent = card.front;
+  document.getElementById('fcBackText').textContent = card.back;
+  document.getElementById('fcTipText').textContent = card.tip ? `💡 ${card.tip}` : '';
+  if (window.lucide) lucide.createIcons();
+}
+
+function flipCurrentCard() {
+  fcFlipped = !fcFlipped;
+  document.getElementById('flipCardInner').classList.toggle('is-flipped', fcFlipped);
+}
+
+function rateCurrentCard(rating) {
+  const deck = getFilteredCards();
+  if (!deck.length) return;
+  const card = deck[fcIdx];
+  const orig = state.flashcards.find(x => x.id === card.id);
+  if (orig) {
+    orig.status = (rating === 'good' || rating === 'easy') ? 'mastered' : 'review';
+    saveState();
+  }
+  showToast(rating === 'easy' ? 'Süper! Kart öğrenildi olarak işaretlendi.' : rating === 'good' ? 'İyi gidiyorsun!' : 'Tekrar listesinde tutuldu.', rating === 'again' ? 'info' : 'success');
+  fcIdx++;
+  renderFlashcard();
+}
+
+/* ==================== INTERACTIVE DIAGRAMS ==================== */
+function getAvailableDiagrams() {
+  const list = [];
+  // User custom schemas first
+  (state.schemas || []).forEach(sc => {
+    list.push({ id: sc.id, label: sc.title, course: sc.course, isCustom: true, nodes: sc.nodes });
+  });
+  // Auto-generate flowcharts from added slides
+  state.slides.forEach(sl => {
+    const nodes = (sl.bullets || []).slice(0, 5).map((b, i) => ({
+      title: `Madde ${i + 1}`,
+      sub: (sl.keywords && sl.keywords[i]) ? sl.keywords[i] : sl.course,
+      detail: b,
+      pearl: sl.mnemonic || `${sl.title} — kritik slayt özeti`
+    }));
+    if (nodes.length) {
+      list.push({ id: `auto-${sl.id}`, label: sl.title, course: sl.course, isCustom: false, nodes });
+    }
+  });
+  return list;
+}
+
+function renderDiagram(key) {
+  const all = getAvailableDiagrams();
+  const switcher = document.getElementById('diagramSwitcher');
+  const canvas = document.getElementById('diagramCanvas');
+  const detailBox = document.getElementById('diagramDetailBox');
+
+  if (all.length === 0) {
+    switcher.innerHTML = '';
+    detailBox.classList.add('hidden');
+    canvas.innerHTML = `
+      <div class="text-center py-10 space-y-2.5">
+        <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 mx-auto flex items-center justify-center">
+          <i data-lucide="git-fork" class="w-6 h-6"></i>
+        </div>
+        <p class="text-sm font-bold text-slate-800">Henüz şema oluşmadı.</p>
+        <p class="text-xs text-slate-500 max-w-md mx-auto">Slayt eklediğinde özet maddeleri otomatik olarak tıklanabilir akış şemasına dönüşür veya yukarıdan "Yeni Şema Oluştur" ile kendi yolağını ekleyebilirsin.</p>
+      </div>
+    `;
+    if (window.lucide) lucide.createIcons();
+    return;
+  }
+
+  const chosen = all.find(x => x.id === key) || all[0];
+  activeDiagram = chosen.id;
+
+  switcher.innerHTML = all.map(d => {
+    const act = d.id === activeDiagram;
+    return `<button onclick="renderDiagram('${d.id}')" class="diag-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition border flex items-center gap-1.5 ${act ? 'bg-brand-600 text-white border-brand-600 shadow-sm' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'}">
+      <span>${escapeHtml(d.label)}</span>
+      <span class="text-[10px] opacity-75">(${escapeHtml(d.course)})</span>
+    </button>`;
+  }).join('');
+
+  canvas.innerHTML = `
+    <div class="flex flex-col gap-3">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border ${courseBadgeClass(chosen.course)}">${escapeHtml(chosen.course)}</span>
+          <span class="text-xs text-slate-400">${chosen.isCustom ? 'Özel şema' : 'Slayttan otomatik oluşturuldu'}</span>
+        </div>
+        ${chosen.isCustom ? `<button onclick="deleteSchema('${chosen.id}')" class="text-xs text-rose-600 hover:underline flex items-center gap-1"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i> Şemayı Sil</button>` : ''}
+      </div>
+      <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-2.5">
+        ${chosen.nodes.map((n, i) => `
+          <button onclick="selectDiagramNode('${chosen.id}', ${i})" class="diagram-node flex-1 text-left p-4 rounded-2xl border-2 border-slate-200 bg-slate-50 hover:bg-white hover:border-brand-500 transition">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Adım ${i + 1}</div>
+            <div class="text-sm font-extrabold text-slate-900">${escapeHtml(n.title)}</div>
+            <div class="text-xs text-slate-500 mt-0.5 line-clamp-2">${escapeHtml(n.sub || n.detail)}</div>
+          </button>
+          ${i < chosen.nodes.length - 1 ? '<div class="hidden lg:flex text-slate-300 font-bold text-lg shrink-0">→</div><div class="lg:hidden text-center text-slate-300 font-bold text-sm">↓</div>' : ''}
+        `).join('')}
+      </div>
+    </div>
+  `;
+
+  detailBox.classList.remove('hidden');
+  selectDiagramNode(chosen.id, 0);
+  if (window.lucide) lucide.createIcons();
+}
+
+function selectDiagramNode(key, idx) {
+  const all = getAvailableDiagrams();
+  const d = all.find(x => x.id === key);
+  if (!d || !d.nodes[idx]) return;
+  const n = d.nodes[idx];
+  document.getElementById('diagDetailTitle').textContent = `${n.title}${n.sub ? ' — ' + n.sub : ''}`;
+  document.getElementById('diagDetailText').textContent = n.detail;
+  document.getElementById('diagDetailPearl').textContent = n.pearl ? `⚡ ${n.pearl}` : '';
+  document.getElementById('diagDetailPearl').classList.toggle('hidden', !n.pearl);
+  document.querySelectorAll('#diagramCanvas .diagram-node').forEach((el, i) => {
+    el.classList.toggle('border-brand-600', i === idx);
+    el.classList.toggle('bg-brand-50/40', i === idx);
+  });
+}
+
+function deleteSchema(id) {
+  state.schemas = (state.schemas || []).filter(sc => sc.id !== id);
+  saveState();
+  activeDiagram = null;
+  renderDiagram(null);
+  showToast('Şema silindi.', 'info');
+}
+
+/* ==================== QUICK ADD HELPERS ==================== */
+function closeQuickAdd() { document.getElementById('quickAddModal').classList.add('hidden'); }
+function openSlideAdder() {
+  closeQuickAdd();
+  switchTab('slides');
+  document.getElementById('slideFormWrap').classList.remove('hidden');
+  document.getElementById('newSlideTitle').focus();
+}
+function openExamAdder() {
+  closeQuickAdd();
+  switchTab('exams');
+  document.getElementById('examFormWrap').classList.remove('hidden');
+  document.getElementById('newExamStem').focus();
+}
+function openCardAdder() {
+  closeQuickAdd();
+  switchTab('flashcards');
+  document.getElementById('newCardFormWrap').classList.remove('hidden');
+  document.getElementById('newCardFront').focus();
+}
+
+/* ==================== EVENT BINDINGS ==================== */
+document.addEventListener('DOMContentLoaded', () => {
+  // Nav buttons
+  document.querySelectorAll('.nav-btn').forEach(btn => {
+    btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+  });
+
+  // Modals
+  document.getElementById('openQuickAddBtn').addEventListener('click', () => document.getElementById('quickAddModal').classList.remove('hidden'));
+  document.getElementById('closeQuickAddBtn').addEventListener('click', closeQuickAdd);
+  document.getElementById('quickAddModal').addEventListener('click', e => { if (e.target.id === 'quickAddModal') closeQuickAdd(); });
+
+  // PWA Home Screen install modal & native prompt
+  let deferredInstallPrompt = null;
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    const btn = document.getElementById('nativeInstallBtn');
+    if (btn) btn.classList.remove('hidden');
+  });
+  document.getElementById('openInstallBtn').addEventListener('click', () => document.getElementById('installModal').classList.remove('hidden'));
+  document.getElementById('closeInstallBtn').addEventListener('click', () => document.getElementById('installModal').classList.add('hidden'));
+  document.getElementById('installModal').addEventListener('click', e => { if (e.target.id === 'installModal') e.target.classList.add('hidden'); });
+  document.getElementById('nativeInstallBtn').addEventListener('click', async () => {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    try { await deferredInstallPrompt.userChoice; } catch {}
+    deferredInstallPrompt = null;
+    document.getElementById('nativeInstallBtn').classList.add('hidden');
+    document.getElementById('installModal').classList.add('hidden');
+  });
+
+  document.getElementById('openSettingsBtn').addEventListener('click', () => document.getElementById('settingsModal').classList.remove('hidden'));
+  document.getElementById('closeSettingsBtn').addEventListener('click', () => document.getElementById('settingsModal').classList.add('hidden'));
+  document.getElementById('settingsModal').addEventListener('click', e => { if (e.target.id === 'settingsModal') e.target.classList.add('hidden'); });
+
+  // Export / Import / Reset
+  document.getElementById('exportJsonBtn').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `kurulai-tip2-yedek-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    showToast('Yedek dosyası indirildi!');
+  });
+
+  document.getElementById('importJsonInput').addEventListener('change', e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+      try {
+        const parsed = JSON.parse(ev.target.result);
+        if (parsed.slides && parsed.questions && parsed.flashcards) {
+          state = parsed;
+          saveState();
+          switchTab(activeTab);
+          document.getElementById('settingsModal').classList.add('hidden');
+          showToast('Yedek başarıyla yüklendi!');
+        } else showToast('Geçersiz yedek formatı.', 'error');
+      } catch { showToast('JSON okunamadı.', 'error'); }
+    };
+    reader.readAsText(file);
+  });
+
+  document.getElementById('resetDataBtn').addEventListener('click', () => {
+    state = getDefaultData();
+    saveState();
+    document.getElementById('settingsModal').classList.add('hidden');
+    switchTab('dashboard');
+    showToast('Tüm veriler temizlendi.', 'info');
+  });
+
+  // Slide form
+  document.getElementById('toggleSlideFormBtn').addEventListener('click', () => {
+    const w = document.getElementById('slideFormWrap');
+    w.classList.toggle('hidden');
+    document.getElementById('slideFormChevron').classList.toggle('rotate-180');
+  });
+  document.getElementById('slideCourseFilter').addEventListener('change', renderSlides);
+
+  async function ensurePdfJsLoaded() {
+    if (typeof window.pdfjsLib !== 'undefined') return window.pdfjsLib;
+    const urls = [
+      'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',
+      'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js'
+    ];
+    for (const url of urls) {
+      try {
+        await new Promise((resolve, reject) => {
+          const sc = document.createElement('script');
+          sc.src = url;
+          sc.onload = resolve;
+          sc.onerror = reject;
+          document.head.appendChild(sc);
+        });
+        if (typeof window.pdfjsLib !== 'undefined') return window.pdfjsLib;
+      } catch {}
+    }
+    return null;
+  }
+
+  function detectFileKind(bytes, fileName) {
+    if (bytes.length >= 5) {
+      const h = String.fromCharCode(bytes[0], bytes[1], bytes[2], bytes[3], bytes[4]);
+      if (h.startsWith('%PDF-')) return 'pdf';
+      if (bytes[0] === 0x50 && bytes[1] === 0x4B) return 'zip_noteful';
+      if (bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4E && bytes[3] === 0x47) return 'image';
+      if (bytes[0] === 0xFF && bytes[1] === 0xD8 && bytes[2] === 0xFF) return 'image';
+    }
+    if (/\.noteful$/i.test(fileName || '')) return 'zip_noteful';
+    if (/\.(png|jpe?g|webp|heic|gif)$/i.test(fileName || '')) return 'image';
+    if (/\.pdf$/i.test(fileName || '')) return 'pdf';
+    return 'text';
+  }
+
+  function decodePdfLiterals(raw) {
+    const out = [];
+    const tjRegex = /\(([^()\\]*(?:\\.[^()\\]*)*)\)\s*Tj|\[(.*?)\]\s*TJ/g;
+    let m;
+    while ((m = tjRegex.exec(raw)) !== null) {
+      if (m[1] !== undefined) {
+        out.push(m[1].replace(/\\([()\\nrt])/g, (_, ch) => ch === 'n' ? ' ' : ch === 'r' ? ' ' : ch === 't' ? ' ' : ch));
+      } else if (m[2] !== undefined) {
+        const inner = m[2].match(/\(([^()\\]*(?:\\.[^()\\]*)*)\)/g) || [];
+        out.push(inner.map(x => x.slice(1, -1).replace(/\\([()\\nrt])/g, (_, ch) => ch === 'n' ? ' ' : ch === 'r' ? ' ' : ch === 't' ? ' ' : ch)).join(''));
+      }
+    }
+    return out.join(' ').replace(/[^\x20-\x7E\u00C0-\u024F]/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  async function fallbackExtractPdfText(bytes) {
+    const latin = new TextDecoder('latin1').decode(bytes);
+    const chunks = [];
+    const streamRe = /stream\r?\n([\s\S]*?)\r?\nendstream/g;
+    let sm;
+    while ((sm = streamRe.exec(latin)) !== null && chunks.length < 250) {
+      const sStart = sm.index + sm[0].indexOf(sm[1]);
+      const sEnd = sStart + sm[1].length;
+      const slice = bytes.subarray(sStart, sEnd);
+      // Try uncompressed literal text first
+      const direct = decodePdfLiterals(sm[1]);
+      if (direct.length > 10) { chunks.push(direct); continue; }
+      // Try native browser FlateDecode decompression
+      if (typeof DecompressionStream !== 'undefined') {
+        try {
+          const ds = new DecompressionStream('deflate');
+          const writer = ds.writable.getWriter();
+          writer.write(slice);
+          writer.close();
+          const buf = await new Response(ds.readable).arrayBuffer();
+          const dec = new TextDecoder('latin1').decode(new Uint8Array(buf));
+          const txt = decodePdfLiterals(dec);
+          if (txt.length > 10) chunks.push(txt);
+        } catch {}
+      }
+    }
+    const pageMatches = latin.match(/\/Type\s*\/Page\b/g);
+    return { text: chunks.join('\n\n').trim(), totalPages: pageMatches ? pageMatches.length : 1 };
+  }
+
+  async function extractTextFromPdfFile(file, statusEl) {
+    const arrayBuffer = await file.arrayBuffer();
+    const bytes = new Uint8Array(arrayBuffer);
+    const kind = detectFileKind(bytes, file.name);
+
+    if (kind === 'zip_noteful') {
+      throw new Error('NOTEFUL_ARCHIVE');
+    }
+    if (kind === 'image') {
+      throw new Error('IMAGE_ONLY');
+    }
+    if (kind !== 'pdf') {
+      const txt = new TextDecoder('utf-8').decode(bytes);
+      return { text: txt, totalPages: 1 };
+    }
+
+    // 1. Try PDF.js (main thread, then worker fallback)
+    const lib = await ensurePdfJsLoaded();
+    if (lib) {
+      try {
+        let pdf = null;
+        try {
+          pdf = await lib.getDocument({
+            data: bytes.slice(0),
+            disableWorker: true,
+            isEvalSupported: false,
+            useSystemFonts: true,
+            disableFontFace: true,
+            verbosity: 0
+          }).promise;
+        } catch {
+          lib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+          pdf = await lib.getDocument({
+            data: bytes.slice(0),
+            isEvalSupported: false,
+            useSystemFonts: true,
+            verbosity: 0
+          }).promise;
+        }
+        const total = pdf.numPages;
+        const pages = [];
+        for (let i = 1; i <= total; i++) {
+          if (statusEl) {
+            statusEl.classList.remove('hidden');
+            statusEl.textContent = `PDF okunuyor: sayfa ${i} / ${total}...`;
+          }
+          const page = await pdf.getPage(i);
+          const content = await page.getTextContent();
+          const text = content.items.map(it => (it.str || '')).join(' ').replace(/\s+/g, ' ').trim();
+          if (text) pages.push(text);
+        }
+        const joined = pages.join('\n\n').trim();
+        if (joined.length >= 15) return { text: joined, totalPages: total };
+      } catch {}
+    }
+
+    // 2. Zero-dependency fallback (works even if CDN scripts are blocked)
+    if (statusEl) {
+      statusEl.classList.remove('hidden');
+      statusEl.textContent = 'Alternatif PDF motoruyla metin çıkarılıyor...';
+    }
+    const fb = await fallbackExtractPdfText(bytes);
+    if (fb.text.length >= 15) return fb;
+
+    throw new Error('NO_TEXT_LAYER');
+  }
+
+  async function handleSlideFile(file) {
+    if (!file) return;
+    const statusEl = document.getElementById('pdfReadStatus');
+    const isPdf = file.type === 'application/pdf' || /\.pdf$/i.test(file.name);
+    if (isPdf) {
+      try {
+        statusEl.classList.remove('hidden');
+        statusEl.textContent = 'Noteful PDF açılıyor...';
+        const { text, totalPages } = await extractTextFromPdfFile(file, statusEl);
+        if (!text || text.length < 15) {
+          statusEl.textContent = '⚠️ Bu PDF sadece görsel/el yazısı içeriyor (seçilebilir metin katmanı yok). Metni kopyalayıp yapıştırabilirsin.';
+          showToast('PDF içinde seçilebilir metin bulunamadı.', 'error');
+          return;
+        }
+        document.getElementById('newSlideText').value = text;
+        if (!document.getElementById('newSlideTitle').value.trim()) {
+          document.getElementById('newSlideTitle').value = file.name.replace(/\.pdf$/i, '');
+        }
+        statusEl.textContent = `✓ ${totalPages} sayfa PDF başarıyla okundu (${text.length.toLocaleString('tr-TR')} karakter). Şimdi "Özetle ve Kurula Ekle"ye basabilirsin.`;
+        showToast(`${totalPages} sayfa PDF başarıyla aktarıldı!`);
+      } catch (err) {
+        statusEl.classList.remove('hidden');
+        const sizeKb = Math.round((file.size || 0) / 1024);
+        if (err.message === 'NOTEFUL_ARCHIVE') {
+          statusEl.textContent = `⚠️ "${file.name}" (${sizeKb} KB) Noteful'un özel paket formatında (.noteful/zip). Noteful'da Paylaş → PDF olarak dışa aktarıp yüklemen gerekiyor.`;
+          showToast('Bu dosya .noteful paketi; PDF olarak dışa aktar.', 'error');
+        } else if (err.message === 'IMAGE_ONLY') {
+          statusEl.textContent = `⚠️ "${file.name}" (${sizeKb} KB) bir görsel dosyası. Uygulama sadece metin katmanı olan PDF ve yazıları okuyabilir.`;
+          showToast('Görsel dosyası doğrudan okunamıyor.', 'error');
+        } else if (err.message === 'NO_TEXT_LAYER') {
+          statusEl.textContent = `⚠️ "${file.name}" (${sizeKb} KB) PDF olarak algılandı ama içinde seçilebilir metin katmanı bulunamadı (el yazısı / taranmış / düzleştirilmiş PDF). Noteful'da PDF dışa aktarırken "Metni koru / Saydam" ayarını kullanabilir veya dosyayı doğrudan sohbete yükleyebilirsin.`;
+          showToast('Bu PDF görsel/el yazısı içeriyor (metin katmanı yok).', 'error');
+        } else {
+          statusEl.textContent = `⚠️ "${file.name}" (${sizeKb} KB) okunamadı: ${err.message || 'Bilinmeyen hata.'}`;
+          showToast('Dosya okunamadı.', 'error');
+        }
+      }
+    } else {
+      const reader = new FileReader();
+      reader.onload = ev => {
+        document.getElementById('newSlideText').value = ev.target.result;
+        if (!document.getElementById('newSlideTitle').value.trim()) {
+          document.getElementById('newSlideTitle').value = file.name.replace(/\.(txt|md|text|csv)$/i, '');
+        }
+        statusEl.classList.remove('hidden');
+        statusEl.textContent = `✓ ${file.name} metni aktarıldı.`;
+        showToast('Dosya metni aktarıldı!');
+      };
+      reader.readAsText(file);
+    }
+  }
+
+  document.getElementById('slideFileInput').addEventListener('change', e => {
+    handleSlideFile(e.target.files[0]);
+    e.target.value = '';
+  });
+
+  function autoCreateSlideFromText(title, course, text) {
+    const cleanText = (text || '').trim();
+    if (cleanText.length < 20) return false;
+    const res = summarizeSlideText(cleanText, title, course);
+    state.slides.unshift({
+      id: `sl-${Date.now()}`,
+      course,
+      title,
+      isSample: false,
+      addedAt: new Date().toISOString().slice(0, 10),
+      bullets: res.bullets,
+      mnemonic: res.mnemonic,
+      keywords: res.keywords
+    });
+    if (document.getElementById('autoMakeCards').checked) {
+      state.flashcards.unshift(...res.generatedCards);
+    }
+    if (document.getElementById('autoMakeQuiz').checked) {
+      state.questions.unshift(res.generatedQuiz);
+    }
+    saveState();
+    syncCourseFilterOptions();
+    switchTab('slides');
+    renderSlides();
+    showToast(`"${title}" özetlendi; kart, soru ve şema eklendi!`);
+    return true;
+  }
+
+  async function handleUniversalDrop(dataTransfer, autoProcess = true) {
+    const statusEl = document.getElementById('pdfReadStatus');
+    let file = null;
+    if (dataTransfer.files && dataTransfer.files.length > 0) {
+      file = dataTransfer.files[0];
+    } else if (dataTransfer.items && dataTransfer.items.length > 0) {
+      for (const item of dataTransfer.items) {
+        if (item.kind === 'file') {
+          const f = item.getAsFile();
+          if (f) { file = f; break; }
+        }
+      }
+    }
+
+    if (file) {
+      if (/\.noteful$/i.test(file.name)) {
+        switchTab('slides');
+        statusEl.classList.remove('hidden');
+        statusEl.textContent = '⚠️ Noteful\'un kendi ".noteful" paketini tarayıcı okuyamıyor. Noteful\'da Paylaş → PDF olarak dışa aktarıp bırakman yeterli.';
+        showToast("Önce Noteful'dan PDF olarak dışa aktar.", 'error');
+        return;
+      }
+      await handleSlideFile(file);
+      if (autoProcess) {
+        const text = document.getElementById('newSlideText').value.trim();
+        const title = document.getElementById('newSlideTitle').value.trim() || file.name.replace(/\.(pdf|txt|md|text|csv)$/i, '');
+        const course = document.getElementById('newSlideCourse').value.trim() || 'Genel';
+        if (text.length >= 25) {
+          autoCreateSlideFromText(title, course, text);
+          document.getElementById('newSlideTitle').value = '';
+          document.getElementById('newSlideText').value = '';
+        }
+      }
+      return;
+    }
+
+    // Fallback: dragged text or rich HTML selection from Noteful/PDF viewer/browser
+    let plain = dataTransfer.getData('text/plain') || '';
+    if (!plain) {
+      const html = dataTransfer.getData('text/html') || '';
+      if (html) {
+        const tmp = document.createElement('div');
+        tmp.innerHTML = html;
+        plain = (tmp.innerText || tmp.textContent || '').trim();
+      }
+    }
+    if (plain.trim().length >= 20) {
+      const firstLine = plain.trim().split(/\n|\./)[0].slice(0, 52).trim() || 'Sürüklenen Not';
+      const course = document.getElementById('newSlideCourse').value.trim() || 'Genel';
+      document.getElementById('newSlideText').value = plain.trim();
+      if (!document.getElementById('newSlideTitle').value.trim()) {
+        document.getElementById('newSlideTitle').value = firstLine;
+      }
+      if (autoProcess) {
+        autoCreateSlideFromText(firstLine, course, plain.trim());
+        document.getElementById('newSlideTitle').value = '';
+        document.getElementById('newSlideText').value = '';
+      } else {
+        switchTab('slides');
+        showToast('Seçili metin aktarıldı!');
+      }
+      return;
+    }
+
+    showToast('Sürüklenen öğede okunabilir PDF veya metin bulunamadı.', 'error');
+  }
+
+  // Local dropzone
+  const dropZone = document.getElementById('pdfDropZone');
+  dropZone.addEventListener('click', () => document.getElementById('slideFileInput').click());
+  dropZone.addEventListener('dragover', e => {
+    e.preventDefault();
+    dropZone.classList.add('bg-brand-100', 'border-brand-600');
+  });
+  dropZone.addEventListener('dragleave', () => {
+    dropZone.classList.remove('bg-brand-100', 'border-brand-600');
+  });
+  dropZone.addEventListener('drop', e => {
+    e.preventDefault();
+    e.stopPropagation();
+    dropZone.classList.remove('bg-brand-100', 'border-brand-600');
+    document.getElementById('globalDropOverlay').classList.add('hidden');
+    handleUniversalDrop(e.dataTransfer, true);
+  });
+
+  // Full-window drop anywhere on the page
+  let dragDepth = 0;
+  const globalOverlay = document.getElementById('globalDropOverlay');
+  window.addEventListener('dragenter', e => {
+    e.preventDefault();
+    dragDepth++;
+    globalOverlay.classList.remove('hidden');
+  });
+  window.addEventListener('dragover', e => {
+    e.preventDefault();
+    if (e.dataTransfer) e.dataTransfer.dropEffect = 'copy';
+  });
+  window.addEventListener('dragleave', e => {
+    e.preventDefault();
+    dragDepth = Math.max(0, dragDepth - 1);
+    if (dragDepth === 0) globalOverlay.classList.add('hidden');
+  });
+  window.addEventListener('drop', e => {
+    e.preventDefault();
+    dragDepth = 0;
+    globalOverlay.classList.add('hidden');
+    handleUniversalDrop(e.dataTransfer, true);
+  });
+
+  // Past Exam PDF import
+  document.getElementById('examPdfInput').addEventListener('change', async e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const statusEl = document.getElementById('examPdfStatus');
+    if (/\.pdf$/i.test(file.name) || file.type === 'application/pdf') {
+      try {
+        statusEl.classList.remove('hidden');
+        statusEl.textContent = 'Çıkmış PDF okunuyor...';
+        const { text, totalPages } = await extractTextFromPdfFile(file, statusEl);
+        document.getElementById('bulkExamText').value = text;
+        statusEl.textContent = `✓ ${totalPages} sayfa çıkmış PDF aktarıldı. Şıkları kontrol edip "Toplu İçe Aktar"a bas.`;
+        showToast('Çıkmış PDF metni aktarıldı!');
+      } catch (err) {
+        statusEl.textContent = 'PDF okunamadı: ' + (err.message || '');
+        showToast('Çıkmış PDF okunamadı.', 'error');
+      }
+    } else {
+      const reader = new FileReader();
+      reader.onload = ev => {
+        document.getElementById('bulkExamText').value = ev.target.result;
+        statusEl.classList.remove('hidden');
+        statusEl.textContent = `✓ ${file.name} aktarıldı.`;
+      };
+      reader.readAsText(file);
+    }
+    e.target.value = '';
+  });
+
+  // Committee name edit modal
+  document.getElementById('editCommitteeBtn').addEventListener('click', () => {
+    document.getElementById('committeeNameInput').value = state.committeeName === 'Kurulunu Adlandır' ? '' : state.committeeName;
+    document.getElementById('committeeModal').classList.remove('hidden');
+    document.getElementById('committeeNameInput').focus();
+  });
+  document.getElementById('closeCommitteeBtn').addEventListener('click', () => document.getElementById('committeeModal').classList.add('hidden'));
+  document.getElementById('committeeModal').addEventListener('click', e => { if (e.target.id === 'committeeModal') e.target.classList.add('hidden'); });
+  document.getElementById('saveCommitteeBtn').addEventListener('click', () => {
+    const val = document.getElementById('committeeNameInput').value.trim();
+    state.committeeName = val || 'Kurulunu Adlandır';
+    saveState();
+    document.getElementById('activeCommitteeLabel').textContent = state.committeeName;
+    document.getElementById('committeeModal').classList.add('hidden');
+    showToast('Kurul adı güncellendi!');
+  });
+
+  document.getElementById('analyzeSlideBtn').addEventListener('click', () => {
+    const title = document.getElementById('newSlideTitle').value.trim();
+    const course = document.getElementById('newSlideCourse').value.trim() || 'Genel';
+    const text = document.getElementById('newSlideText').value.trim();
+    if (!title || text.length < 25) {
+      showToast('Lütfen başlık ve en az 25 karakter slayt metni gir.', 'error');
+      return;
+    }
+    const res = summarizeSlideText(text, title, course);
+    state.slides.unshift({
+      id: `sl-${Date.now()}`,
+      course,
+      title,
+      isSample: false,
+      addedAt: new Date().toISOString().slice(0, 10),
+      bullets: res.bullets,
+      mnemonic: res.mnemonic,
+      keywords: res.keywords
+    });
+    if (document.getElementById('autoMakeCards').checked) {
+      state.flashcards.unshift(...res.generatedCards);
+    }
+    if (document.getElementById('autoMakeQuiz').checked) {
+      state.questions.unshift(res.generatedQuiz);
+    }
+    saveState();
+    document.getElementById('newSlideTitle').value = '';
+    document.getElementById('newSlideText').value = '';
+    document.getElementById('slideFormWrap').classList.add('hidden');
+    syncCourseFilterOptions();
+    renderSlides();
+    showToast('Slayt özetlendi; kart ve soru eklendi!');
+  });
+
+  // Exam form
+  document.getElementById('toggleExamFormBtn').addEventListener('click', () => document.getElementById('examFormWrap').classList.toggle('hidden'));
+  document.getElementById('closeExamFormBtn').addEventListener('click', () => document.getElementById('examFormWrap').classList.add('hidden'));
+  document.getElementById('parseBulkExamOpenBtn').addEventListener('click', () => document.getElementById('bulkExamBox').classList.toggle('hidden'));
+  document.getElementById('examSearchInput').addEventListener('input', renderExamBankList);
+  document.getElementById('examStyleFilter').addEventListener('change', renderExamBankList);
+
+  document.getElementById('saveNewExamBtn').addEventListener('click', () => {
+    const stem = document.getElementById('newExamStem').value.trim();
+    const opts = [0,1,2,3,4].map(i => document.getElementById(`newOpt${i}`).value.trim());
+    if (!stem || opts.some(o => !o)) {
+      showToast('Lütfen soru kökü ve 5 şıkkı doldur.', 'error');
+      return;
+    }
+    const course = document.getElementById('newExamCourse').value.trim() || 'Genel';
+    const year = document.getElementById('newExamYear').value.trim() || 'Çıkmış';
+    const answer = parseInt(document.getElementById('newExamAnswer').value, 10);
+    const explanation = document.getElementById('newExamExp').value.trim();
+    state.questions.unshift({
+      id: `q-${Date.now()}`,
+      course,
+      year,
+      stem,
+      options: opts,
+      answer,
+      explanation: explanation || `Hoca soru kalıbı: ${classifyQuestionStyle(stem)}.`,
+      style: classifyQuestionStyle(stem),
+      source: 'Eklenen Çıkmış'
+    });
+    saveState();
+    document.getElementById('newExamStem').value = '';
+    [0,1,2,3,4].forEach(i => document.getElementById(`newOpt${i}`).value = '');
+    document.getElementById('newExamExp').value = '';
+    document.getElementById('examFormWrap').classList.add('hidden');
+    renderExams();
+    showToast('Çıkmış soru analiz edildi ve eklendi!');
+  });
+
+  document.getElementById('importBulkExamBtn').addEventListener('click', () => {
+    const raw = document.getElementById('bulkExamText').value.trim();
+    if (!raw) return;
+    const course = document.getElementById('newExamCourse').value.trim() || 'Genel';
+    const blocks = raw.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean);
+    let added = 0;
+    const mapLetter = { A: 0, B: 1, C: 2, D: 3, E: 4 };
+    blocks.forEach(b => {
+      const lines = b.split('\n').map(l => l.trim()).filter(Boolean);
+      const ansLine = lines.find(l => /^cevap\s*[:\-]\s*[A-E]/i.test(l));
+      const optLines = lines.filter(l => /^[A-E][\)\.\-]\s+/.test(l));
+      const stem = lines.find(l => !/^[A-E][\)\.\-]\s+/.test(l) && !/^cevap/i.test(l));
+      if (stem && optLines.length >= 4) {
+        const opts = optLines.slice(0, 5).map(l => l.replace(/^[A-E][\)\.\-]\s+/, '').trim());
+        while (opts.length < 5) opts.push('Hiçbiri');
+        const ansLetter = ansLine ? (ansLine.match(/[A-E]/i) || ['A'])[0].toUpperCase() : 'A';
+        state.questions.unshift({
+          id: `q-${Date.now()}-${added}`,
+          course,
+          year: 'Toplu Çıkmış',
+          stem,
+          options: opts,
+          answer: mapLetter[ansLetter] ?? 0,
+          explanation: 'Toplu içe aktarıldı; istediğin gibi düzenleyebilirsin.',
+          style: classifyQuestionStyle(stem),
+          source: 'Toplu Çıkmış'
+        });
+        added++;
+      }
+    });
+    if (added > 0) {
+      saveState();
+      document.getElementById('bulkExamText').value = '';
+      renderExams();
+      showToast(`${added} çıkmış soru içe aktarıldı ve analiz edildi!`);
+    } else {
+      showToast('Format algılanamadı. Örnekteki gibi A) B) C) D) E) kullan.', 'error');
+    }
+  });
+
+  // Quiz buttons
+  document.getElementById('startQuizBtn').addEventListener('click', () => startQuiz(false));
+  document.getElementById('startWrongQuizBtn').addEventListener('click', () => startQuiz(true));
+  document.getElementById('retryWrongBtn').addEventListener('click', () => startQuiz(true));
+  document.getElementById('quitQuizBtn').addEventListener('click', finishQuiz);
+  document.getElementById('quizPrevBtn').addEventListener('click', () => { if (quiz.idx > 0) { quiz.idx--; renderQuizQuestion(); } });
+  document.getElementById('quizNextBtn').addEventListener('click', () => {
+    if (quiz.idx < quiz.questions.length - 1) { quiz.idx++; renderQuizQuestion(); }
+    else finishQuiz();
+  });
+  document.getElementById('quizToCardBtn').addEventListener('click', () => {
+    const q = quiz.questions[quiz.idx];
+    if (!q) return;
+    state.flashcards.unshift({
+      id: `fc-${Date.now()}`,
+      course: q.course,
+      front: q.stem,
+      back: `${['A','B','C','D','E'][q.answer]}) ${q.options[q.answer]}`,
+      tip: q.explanation || '',
+      status: 'review'
+    });
+    saveState();
+    showToast('Soru flaş kart destesine eklendi!');
+  });
+
+  // Flashcards
+  document.getElementById('toggleNewCardBtn').addEventListener('click', () => document.getElementById('newCardFormWrap').classList.toggle('hidden'));
+  document.getElementById('cancelNewCardBtn').addEventListener('click', () => document.getElementById('newCardFormWrap').classList.add('hidden'));
+  document.getElementById('saveNewCardBtn').addEventListener('click', () => {
+    const front = document.getElementById('newCardFront').value.trim();
+    const back = document.getElementById('newCardBack').value.trim();
+    if (!front || !back) { showToast('Ön ve arka yüzü doldur.', 'error'); return; }
+    state.flashcards.unshift({
+      id: `fc-${Date.now()}`,
+      course: document.getElementById('newCardCourse').value.trim() || 'Genel',
+      front,
+      back,
+      tip: '',
+      status: 'review'
+    });
+    saveState();
+    document.getElementById('newCardFront').value = '';
+    document.getElementById('newCardBack').value = '';
+    document.getElementById('newCardFormWrap').classList.add('hidden');
+    fcIdx = 0;
+    renderFlashcard();
+    showToast('Yeni kart eklendi!');
+  });
+
+  document.getElementById('flipCardInner').addEventListener('click', flipCurrentCard);
+  document.getElementById('cardCourseFilter').addEventListener('change', () => { fcIdx = 0; renderFlashcard(); });
+  document.getElementById('cardStatusFilter').addEventListener('change', () => { fcIdx = 0; renderFlashcard(); });
+  document.getElementById('fcPrevBtn').addEventListener('click', () => { fcIdx--; renderFlashcard(); });
+  document.getElementById('fcNextBtn').addEventListener('click', () => { fcIdx++; renderFlashcard(); });
+  document.getElementById('fcDeleteBtn').addEventListener('click', () => {
+    const deck = getFilteredCards();
+    if (!deck.length) return;
+    const id = deck[fcIdx].id;
+    state.flashcards = state.flashcards.filter(c => c.id !== id);
+    saveState();
+    renderFlashcard();
+    showToast('Kart silindi.', 'info');
+  });
+  document.querySelectorAll('.fc-rate-btn').forEach(btn => {
+    btn.addEventListener('click', () => rateCurrentCard(btn.dataset.rate));
+  });
+
+  // Custom schema builder
+  document.getElementById('toggleSchemaFormBtn').addEventListener('click', () => document.getElementById('schemaFormWrap').classList.toggle('hidden'));
+  document.getElementById('cancelSchemaBtn').addEventListener('click', () => document.getElementById('schemaFormWrap').classList.add('hidden'));
+  document.getElementById('saveSchemaBtn').addEventListener('click', () => {
+    const title = document.getElementById('newSchemaTitle').value.trim();
+    const course = document.getElementById('newSchemaCourse').value.trim() || 'Genel';
+    const raw = document.getElementById('newSchemaSteps').value.trim();
+    const lines = raw.split('\n').map(l => l.trim()).filter(Boolean);
+    if (!title || lines.length < 2) {
+      showToast('Başlık ve en az 2 adım satırı gir.', 'error');
+      return;
+    }
+    const nodes = lines.map((line, i) => {
+      const parts = line.split('|').map(p => p.trim());
+      return {
+        title: parts[0] || `Adım ${i + 1}`,
+        sub: parts.length > 1 ? parts[1].slice(0, 48) : '',
+        detail: parts[1] || parts[0],
+        pearl: parts[2] || ''
+      };
+    });
+    const newId = `sc-${Date.now()}`;
+    state.schemas.unshift({ id: newId, title, course, nodes });
+    saveState();
+    document.getElementById('newSchemaTitle').value = '';
+    document.getElementById('newSchemaSteps').value = '';
+    document.getElementById('schemaFormWrap').classList.add('hidden');
+    activeDiagram = newId;
+    renderDiagram(newId);
+    showToast('Özel şeman oluşturuldu!');
+  });
+
+  // Keyboard shortcuts for flashcards
+  document.addEventListener('keydown', e => {
+    if (activeTab !== 'flashcards') return;
+    if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+    if (e.code === 'Space') { e.preventDefault(); flipCurrentCard(); }
+    if (e.key === '1') rateCurrentCard('again');
+    if (e.key === '2') rateCurrentCard('hard');
+    if (e.key === '3') rateCurrentCard('good');
+    if (e.key === '4') rateCurrentCard('easy');
+    if (e.key === 'ArrowRight') { fcIdx++; renderFlashcard(); }
+    if (e.key === 'ArrowLeft') { fcIdx--; renderFlashcard(); }
+  });
+
+  switchTab('dashboard');
+});
+</script>
+</body>
+</html>
